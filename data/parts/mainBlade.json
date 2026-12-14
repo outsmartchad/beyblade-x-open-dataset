@@ -1,0 +1,2506 @@
+[
+  {
+    "id": "MB-PRD-085683-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-57-01",
+    "type": "stamina",
+    "releaseDate": "2029-08-29",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BXG-57-01 ARC",
+      "enDisplay": "BXG-57-01 BXG-57-01 ARC",
+      "zhHk": "BXG-57-01 弧光",
+      "zhHant": "BXG-57-01 至尊",
+      "zhHans": "BXG-57-01 至尊",
+      "ja": "BXG-57-01 アーク"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 10,
+      "stamina": 40,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-57-01 EvaArc B0-70E Unit-00 Ver..\nDesigned to create strong centrifugal force with two arc-shaped BLADES that place the metal weight on the outside.",
+      "zhHant": "BXG-57-01 福音戰士至尊 B0-70E 零號機版本中收錄。\n將金屬的重量配置在外面的同時，能夠藉由兩個弧形戰刃產生強大的離心力。",
+      "ja": "BXG-57-01 エヴァアーク B0-70E 零号機Ver.に収録。\nメタルの重量を外側に配置した円弧状の２枚刃で強い遠心力を生み出す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-085683-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-57-02",
+    "type": "attack",
+    "releaseDate": "2029-08-29",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BXG-57-02 BRAVE",
+      "enDisplay": "BXG-57-02 BXG-57-02 BRAVE",
+      "zhHk": "BXG-57-02 勇者",
+      "zhHant": "BXG-57-02 勇氣",
+      "zhHans": "BXG-57-02 勇氣",
+      "ja": "BXG-57-02 ブレイブ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 10,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-57-02 EvaBrave A1-70V Unit-01 Ver..\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​",
+      "zhHant": "BXG-57-02 福音戰士勇氣 A1-70V 初號機版本中收錄。\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。",
+      "ja": "BXG-57-02 エヴァブレイブ A1-70V 初号機Ver.に収録。\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-085683-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-57-03",
+    "type": "attack",
+    "releaseDate": "2029-08-29",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BXG-57-03 BRUSH",
+      "enDisplay": "BXG-57-03 BXG-57-03 BRUSH",
+      "zhHk": "BXG-57-03 兇尾",
+      "zhHant": "BXG-57-03 九尾",
+      "zhHans": "BXG-57-03 九尾",
+      "ja": "BXG-57-03 ブラッシュ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 15,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-57-03 EvaBrush T2-70A Unit-02 Ver..\nThe structure is made up of nine BLADES that increase in size in stages, allowing for a series of strikes as well as strong attacks.",
+      "zhHant": "BXG-57-03 福音戰士九尾 T2-70A ２號機版本中收錄。\n逐漸加大的9枚戰刃，使其在進行連打的同時，也具備強力打擊的能力。",
+      "ja": "BXG-57-03 エヴァブラッシュ T2-70A 2号機Ver.に収録。\n段階的に大きくなる9枚刃で連打しつつ強攻撃も可能な構造。"
+    }
+  },
+  {
+    "id": "MB-PRD-077602-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BX-55-03",
+    "type": "attack",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Fang",
+      "enDisplay": "BX-55-03 Fang",
+      "zhHk": "BX-55-03 獠牙",
+      "zhHant": "BX-55-03 獠牙",
+      "zhHans": "BX-55-03 獠牙",
+      "ja": "BX-55-03 ファング"
+    },
+    "stats": {
+      "attack": 35,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-55-03 Fang Leon T 9-65HT. Designed to sap the opponent's STAMINA through its four downward-pointing, serrated BLADES.",
+      "zhHant": "BX-55-03 雄獅獠牙 T9-65HT 中收錄。 採用向下尖鋸齒形的 4 枚戰刃設計，用於削減對手的持久力。",
+      "ja": "BX-55-03 レオンファングT9-65HTに収録。 下向きにギザギザ尖った形状の4枚刃により、相手のスタミナを削る設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-077602-04",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BX-55-04",
+    "type": "attack",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Blast",
+      "enDisplay": "BX-55-04 Blast",
+      "zhHk": "BX-55-04 轟裂",
+      "zhHant": "BX-55-04 爆擊",
+      "zhHans": "BX-55-04 轟裂",
+      "ja": "BX-55-04 ブラスト"
+    },
+    "stats": {
+      "attack": 50,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-55-04 Fox Blast R 6-70A. Excellent at bouncing off opponents with its three streamlined, heavy BLADES.",
+      "zhHant": "BX-55-04 極狐爆擊 R6-70A 中收錄。 流線型重裝三枚戰刃，強化擊飛力。",
+      "ja": "BX-55-04 フォックスブラストR6-70Aに収録。 流線形の重厚な3枚刃で相手を弾き飛ばすことに優れる。"
+    }
+  },
+  {
+    "id": "MB-PRD-990012-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-64",
+    "type": "attack",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "B/Blitz",
+      "enDisplay": "BXG-64 B/Blitz",
+      "zhHk": "BXG-64 B/閃擊 金屬塗層:黑",
+      "zhHant": "BXG-64 B/閃擊 金屬塗層:闇黑",
+      "zhHans": "BXG-64 B/閃擊 金屬塗層:黑",
+      "ja": "BXG-64 B／ブリッツ メタルコート:ブラック"
+    },
+    "stats": {
+      "attack": 35,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-64 Blitz Bahamut BK 1-50I Metallic Coat: Black.",
+      "zhHant": "BXG-64 龍王閃擊 BK1-50I 金屬塗層:闇黑中收錄。",
+      "ja": "BXG-64 バハムートブリッツBK 1-50I メタルコート:ブラックに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-077596-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-20-01",
+    "type": "balance",
+    "releaseDate": "2026-11-07",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "W/Force",
+      "enDisplay": "CX-20-01 W/Force",
+      "zhHk": "CX-20-01 W/戰壓 金屬塗層:紅",
+      "zhHant": "CX-20-01 W/原力 金屬塗層:紅",
+      "zhHans": "CX-20-01 W/戰壓 金屬塗層:紅",
+      "ja": "CX-20-01 W／フォース メタルコート:レッド"
+    },
+    "stats": {
+      "attack": 30,
+      "defense": 24,
+      "stamina": 26,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-20-01 Phoenix Force WHM-65MT Metallic Coat: Red.",
+      "zhHant": "CX-20-01 鳳凰原力 WHM-65MT 金屬塗層:紅中收錄。",
+      "ja": "CX-20-01 フェニックスフォースWHM-65MT メタルコート:レッドに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-056102-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-65",
+    "type": "attack",
+    "releaseDate": "2026-11-05",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "VoltGunmetalVer.",
+      "enDisplay": "BXG-65 VoltGunmetalVer.",
+      "zhHk": "BXG-65 雷動 槍灰版",
+      "zhHant": "BXG-65 伏特 槍灰版",
+      "zhHans": "BXG-65 雷動 槍灰版",
+      "ja": "BXG-65 ボルト ガンメタVer."
+    },
+    "stats": {
+      "attack": 45,
+      "defense": 15,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-65 Valkyrie Volt S 4-70V Gunmetal Ver. Designed with a large 3-BLADE smash shape and aerodynamic structure.",
+      "zhHant": "BXG-65 戰神伏特 S4-70V 槍灰版中收錄。 具備衝擊型大型三枚戰刃與空氣力學結構設計。",
+      "ja": "BXG-65 ワルキューレボルトS4-70V ガンメタVer.に収録。 スマッシュ形状の大型3枚刃と空力構造を併せ持った設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-056225-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXC-21",
+    "type": "stamina",
+    "releaseDate": "2026-10-15",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Hunt",
+      "enDisplay": "BXC-21 Hunt",
+      "zhHk": "BXC-21 狩獵 金屬塗層:白",
+      "zhHant": "BXC-21 狩獵 金屬塗層:白",
+      "zhHans": "BXC-21 狩獵 金屬塗層:白",
+      "ja": "BXC-21 ハント メタルコート:ホワイト"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 15,
+      "stamina": 35,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXC-21 Kid Hunt K 4-70TK Metallic Coat: White. A smooth-shaped rapid-strike BLADE with weight concentrated around the BLADE's periphery, achieving both high endurance and offensive performance.",
+      "zhHant": "BXC-21 基德狩獵 K4-70TK 金屬塗層:白中收錄。 在戰刃外圈集中重量，並採用流線型的連打戰刃設計，實現了高續航與攻擊性能兼備的設計。",
+      "ja": "BXC-21 キッドハントK 4-70TK メタルコート:ホワイトに収録。 ブレード外周に重量を寄せた滑らかな形状の連打刃で、高い持久性能と攻撃性能を両立した設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-080640-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-70",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "weightGrams": 27,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "FRAGE",
+      "enDisplay": "BXG-70 FRAGE",
+      "zhHk": "BXG-70 F／狂怒",
+      "zhHant": "BXG-70 F／狂怒",
+      "zhHans": "BXG-70 F／狂怒",
+      "ja": "BXG-70 F／レイジ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 30,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-700700-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-70",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "FRAGE",
+      "enDisplay": "BXG-70 FRAGE",
+      "zhHk": "BXG-70 F／狂怒",
+      "zhHant": "BXG-70 F／狂怒",
+      "zhHans": "BXG-70 F／狂怒",
+      "ja": "BXG-70 F／レイジ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 30,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-080626-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-19-01",
+    "type": "defense",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TTREAD",
+      "enDisplay": "CX-19-01 TTREAD",
+      "zhHk": "CX-19-01 T／碾壓",
+      "zhHant": "CX-19-01 T／碾壓",
+      "zhHans": "CX-19-01 T／碾壓",
+      "ja": "CX-19-01 T／トレッド"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 67,
+      "stamina": 18,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-01 CROCOTREADTQ 5-50GN.",
+      "zhHant": "CX-19-01 鱷魚碾壓TQ 5-50GN中收錄。",
+      "ja": "CX-19-01 クロコトレッドTQ 5-50GNに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-080626-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-19-02",
+    "type": "defense",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TTREAD",
+      "enDisplay": "CX-19-02 TTREAD",
+      "zhHk": "CX-19-02 T／碾壓",
+      "zhHant": "CX-19-02 T／碾壓",
+      "zhHans": "CX-19-02 T／碾壓",
+      "ja": "CX-19-02 T／トレッド"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 67,
+      "stamina": 18,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-02 CROCOTREADTQ 5-50GN.",
+      "zhHant": "CX-19-02 鱷魚碾壓TQ 5-50GN中收錄。",
+      "ja": "CX-19-02 クロコトレッドTQ 5-50GNに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-080626-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-19-03",
+    "type": "defense",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TTREAD",
+      "enDisplay": "CX-19-03 TTREAD",
+      "zhHk": "CX-19-03 T／碾壓",
+      "zhHant": "CX-19-03 T／碾壓",
+      "zhHans": "CX-19-03 T／碾壓",
+      "ja": "CX-19-03 T／トレッド"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 67,
+      "stamina": 18,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-03 CROCOTREADTQ 5-50GN.",
+      "zhHant": "CX-19-03 鱷魚碾壓TQ 5-50GN中收錄。",
+      "ja": "CX-19-03 クロコトレッドTQ 5-50GNに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-100001-04",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BX-50-04",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BX-50-04 REAPER",
+      "enDisplay": "BX-50-04 BX-50-04 REAPER",
+      "zhHk": "BX-50-04 死神",
+      "zhHant": "BX-50-04 獵魂",
+      "zhHans": "BX-50-04 獵魂",
+      "ja": "BX-50-04 リーパー"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-084174-05",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BX-50-05",
+    "type": "stamina",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "weightGrams": 29,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "FLAME",
+      "enDisplay": "BX-50-05 FLAME",
+      "zhHk": "BX-50-05 烈焰",
+      "zhHant": "BX-50-05 烈焰",
+      "zhHans": "BX-50-05 烈焰",
+      "ja": "BX-50-05 フレイム"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 15,
+      "stamina": 40,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-50-05 WOLFFLAMED 9-65L.\nSmooth circular shape, low aerodynamic drag, and excellent endurance performance.",
+      "zhHant": "BX-50-05 銀狼烈焰D 9-65L中收錄。\n滑順的圓形，大幅降低空氣阻力，實現極致持久力。",
+      "ja": "BX-50-05 ウルフフレイムD 9-65Lに収録。\n滑らかな円形状で空気抵抗が少なく、持久性能に優れる。"
+    }
+  },
+  {
+    "id": "MB-PRD-084174-06",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BX-50-06",
+    "type": "balance",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "weightGrams": 29,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "REAPER",
+      "enDisplay": "BX-50-06 REAPER",
+      "zhHk": "BX-50-06 死神",
+      "zhHant": "BX-50-06 獵魂",
+      "zhHans": "BX-50-06 死神",
+      "ja": "BX-50-06 リーパー"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 10,
+      "stamina": 25,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-50-06 CERBERUSREAPERB 0-80WB.\nFour BLADES with an undulating smash shape, designed to disorientate the opponent with a series of strikes.",
+      "zhHant": "BX-50-06 魔犬獵魂B 0-80WB中收錄。\n高低交錯的4枚戰刃，是能夠發動連擊破壞對手攻勢的設計。",
+      "ja": "BX-50-06 ケルベロスリーパーB 0-80WBに収録。\n起伏のあるスマッシュ形状の4枚刃で、連打により相手の体勢を崩す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-100001-06",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BX-50-06",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BX-50-06 FLAME",
+      "enDisplay": "BX-50-06 BX-50-06 FLAME",
+      "zhHk": "BX-50-06 烈焰",
+      "zhHant": "BX-50-06 烈焰",
+      "zhHans": "BX-50-06 烈焰",
+      "ja": "BX-50-06 フレイム"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-077305-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-79",
+    "type": "balance",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "FORT",
+      "enDisplay": "BXG-79 FORT",
+      "zhHk": "BXG-79 要塞 金屬塗層:黃色",
+      "zhHant": "BXG-79 要塞 金屬塗層:黃",
+      "zhHans": "BXG-79 要塞 金屬塗層:黃色",
+      "ja": "BXG-79 フォート メタルコート:イエロー"
+    },
+    "stats": {
+      "attack": 29,
+      "defense": 17,
+      "stamina": 29,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-79 HORNETFORTR 7-60T Metallic Coat: Yellow.\nA balanced design featuring a four-BLADE smash shape that disrupts the opponent’s balance whilst delivering a flurry of strikes. Metal is painted and performance is improved.",
+      "zhHant": "BXG-79 黃蜂要塞R 7-60T 金屬塗層:黃中收錄。\n採用4枚重擊形狀戰刃，可瓦解對手姿態並進行連續打擊的平衡形狀設計。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXG-79 ホーネットフォートR 7-60T メタルコート:イエローに収録。\n4枚刃のスマッシュ形状で相手の体勢を崩しつつ連打する、バランス形状の設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-077336-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-80",
+    "type": "stamina",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "WRIGGLE",
+      "enDisplay": "BXG-80 WRIGGLE",
+      "zhHk": "BXG-80 蠕動 金屬塗層:藍色",
+      "zhHant": "BXG-80 扭擺 金屬塗層:藍",
+      "zhHans": "BXG-80 蠕動 金屬塗層:藍色",
+      "ja": "BXG-80 リグル メタルコート:ブルー"
+    },
+    "stats": {
+      "attack": 13,
+      "defense": 17,
+      "stamina": 45,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-80 KRAKENWRIGGLES 3-70O Metallic Coat: Blue.\nDesigned to generate powerful centrifugal force using two large, arc-shaped BLADES. Metal is painted and performance is improved.",
+      "zhHant": "BXG-80 海怪扭擺S 3-70O 金屬塗層:藍中收錄。\n採用2枚大型弧形戰刃設計，產生強大離心力。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXG-80 クラーケンリグルS 3-70O メタルコート:ブルーに収録。\n2枚の大きな円弧状の刃で強力な遠心力を生み出す設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-077367-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-81",
+    "type": "stamina",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "ANTLERS",
+      "enDisplay": "BXG-81 ANTLERS",
+      "zhHk": "BXG-81 巨角 金屬塗層:橙色",
+      "zhHant": "BXG-81 戰角 金屬塗層:橘",
+      "zhHans": "BXG-81 巨角 金屬塗層:橙色",
+      "ja": "BXG-81 アントラーズ メタルコート:オレンジ"
+    },
+    "stats": {
+      "attack": 13,
+      "defense": 20,
+      "stamina": 42,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-81 BUCKSANTLERSB 2-60D Metallic Coat: Orange.\nA rounded three-blade design specifically engineered for gliding performance. Metal is painted and performance is improved.",
+      "zhHant": "BXG-81 雄鹿戰角B 2-60D 金屬塗層:橘中收錄。\n能化解攻擊的圓弧形3枚刃設計。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXG-81 バックスアントラーズB 2-60D メタルコート:オレンジに収録。\n受け流し性能に特化した丸みを帯びた3枚刃の設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-077398-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-23",
+    "type": "attack",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "weightGrams": 31,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BRAVE",
+      "enDisplay": "BXH-23 BRAVE",
+      "zhHk": "BXH-23 勇者 金屬塗層:藍色",
+      "zhHant": "BXH-23 勇氣 金屬塗層:水藍",
+      "zhHans": "BXH-23 勇者 金屬塗層:藍色",
+      "ja": "BXH-23 ブレイブ メタルコート:ブルー"
+    },
+    "stats": {
+      "attack": 45,
+      "defense": 15,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-23 DRAKEBRAVEG 4-70I Metallic Coat: Blue.\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​Metal is painted and performance is improved.",
+      "zhHant": "BXH-23 龍神勇氣G 4-70I 金屬塗層:水藍中收錄。\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXH-23 ドレイクブレイブG 4-70I メタルコート:ブルーに収録。\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-089148-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-23",
+    "type": "attack",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "weightGrams": 31,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BRAVE",
+      "enDisplay": "BXH-23 BRAVE",
+      "zhHk": "BXH-23 勇者 金屬塗層:藍色",
+      "zhHant": "BXH-23 勇氣 金屬塗層:水藍",
+      "zhHans": "BXH-23 勇者 金屬塗層:藍色",
+      "ja": "BXH-23 ブレイブ メタルコート:ブルー"
+    },
+    "stats": {
+      "attack": 45,
+      "defense": 15,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-23 DRAKEBRAVEG 4-70I Metallic Coat: Blue.\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​Metal is painted and performance is improved.",
+      "zhHant": "BXH-23 龍神勇氣G 4-70I 金屬塗層:水藍中收錄。\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXH-23 ドレイクブレイブG 4-70I メタルコート:ブルーに収録。\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-096177-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-18-01",
+    "type": "stamina",
+    "releaseDate": "2026-06-13",
+    "rotation": "right",
+    "weightGrams": 27,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "OWHIP",
+      "enDisplay": "CX-18-01 OWHIP",
+      "zhHk": "CX-18-01 O／古鞭",
+      "zhHant": "CX-18-01 O／鞭打",
+      "zhHans": "CX-18-01 O／古鞭",
+      "ja": "CX-18-01 O／ウィップ"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 20,
+      "stamina": 32,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-18-01 BRACHIOWHIPOW 5-70Nr.",
+      "zhHant": "CX-18-01 腕龍鞭打OW 5-70Nr中收錄。",
+      "ja": "CX-18-01 ブラキオウィップOW 5-70Nrに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-096177-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-18-02",
+    "type": "stamina",
+    "releaseDate": "2026-06-13",
+    "rotation": "right",
+    "weightGrams": 27,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "OWHIP",
+      "enDisplay": "CX-18-02 OWHIP",
+      "zhHk": "CX-18-02 O／古鞭",
+      "zhHant": "CX-18-02 O／鞭打",
+      "zhHans": "CX-18-02 O／古鞭",
+      "ja": "CX-18-02 O／ウィップ"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 20,
+      "stamina": 32,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-18-02 BRACHIOWHIPOW 5-70Nr.",
+      "zhHant": "CX-18-02 腕龍鞭打OW 5-70Nr中收錄。",
+      "ja": "CX-18-02 ブラキオウィップOW 5-70Nrに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-096177-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-18-03",
+    "type": "stamina",
+    "releaseDate": "2026-06-13",
+    "rotation": "right",
+    "weightGrams": 27,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "OWHIP",
+      "enDisplay": "CX-18-03 OWHIP",
+      "zhHk": "CX-18-03 O／古鞭",
+      "zhHant": "CX-18-03 O／鞭打",
+      "zhHans": "CX-18-03 O／古鞭",
+      "ja": "CX-18-03 O／ウィップ"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 20,
+      "stamina": 32,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-18-03 BRACHIOWHIPOW 5-70Nr.",
+      "zhHant": "CX-18-03 腕龍鞭打OW 5-70Nr中收錄。",
+      "ja": "CX-18-03 ブラキオウィップOW 5-70Nrに収録。"
+    }
+  },
+  {
+    "id": "MB-EVE-088899-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-22",
+    "type": "stamina",
+    "releaseDate": "2026-06-06",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "FRAGE",
+      "enDisplay": "BXH-22 FRAGE",
+      "zhHk": "BXH-22 F／狂怒 金屬塗層:金色",
+      "zhHant": "BXH-22 F／狂怒 金屬塗層:燦金",
+      "zhHans": "BXH-22 F／狂怒 金屬塗層:燦金",
+      "ja": "BXH-22 F／レイジ メタルコート:ゴールド"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 30,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-080572-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-51",
+    "type": "attack",
+    "releaseDate": "2026-05-30",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BXG-51 BRAVE",
+      "enDisplay": "BXG-51 BXG-51 BRAVE",
+      "zhHk": "BXG-51 勇者",
+      "zhHant": "BXG-51 勇氣",
+      "zhHans": "BXG-51 勇氣",
+      "ja": "BXG-51 ブレイブ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 10,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-096146-01R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "PDELTA",
+      "enDisplay": "PDELTA",
+      "zhHk": "CX-17 P／三極",
+      "zhHant": "CX-17 P／極變",
+      "zhHans": "CX-17 P／極變",
+      "ja": "CX-17 P／デルタ"
+    },
+    "stats": {
+      "attack": 23,
+      "defense": 22,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-096146-01RR",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "PDELTA",
+      "enDisplay": "PDELTA",
+      "zhHk": "CX-17 P／三極",
+      "zhHant": "CX-17 P／極變",
+      "zhHans": "CX-17 P／極變",
+      "ja": "CX-17 P／デルタ"
+    },
+    "stats": {
+      "attack": 23,
+      "defense": 22,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-096146-02R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "PDELTA",
+      "enDisplay": "PDELTA",
+      "zhHk": "CX-17 P／三極",
+      "zhHant": "CX-17 P／極變",
+      "zhHans": "CX-17 P／極變",
+      "ja": "CX-17 P／デルタ"
+    },
+    "stats": {
+      "attack": 23,
+      "defense": 22,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-096146-02RR",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "PDELTA",
+      "enDisplay": "PDELTA",
+      "zhHk": "CX-17 P／三極",
+      "zhHant": "CX-17 P／極變",
+      "zhHans": "CX-17 P／極變",
+      "ja": "CX-17 P／デルタ"
+    },
+    "stats": {
+      "attack": 23,
+      "defense": 22,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-072447-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXC-19",
+    "type": "attack",
+    "releaseDate": "2026-04-15",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BBLITZ",
+      "enDisplay": "BXC-19 BBLITZ",
+      "zhHk": "BXC-19 B／閃擊 金屬塗層:黃色",
+      "zhHant": "BXC-19 B／閃擊 金屬塗層:黃",
+      "zhHans": "BXC-19 B／閃擊 金屬塗層:黃",
+      "ja": "BXC-19 B／ブリッツ メタルコート:イエロー"
+    },
+    "stats": {
+      "attack": 35,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。",
+      "zhHant": "BXC-19 龍王閃擊BK 1-50I 金屬塗層:黃中收錄。",
+      "ja": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。"
+    }
+  },
+  {
+    "id": "MB-PRD-097167-04R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "attack",
+    "releaseDate": "2025-12-27",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BRAVE",
+      "enDisplay": "BRAVE",
+      "zhHk": "UX-18 勇者",
+      "zhHant": "UX-18 勇氣",
+      "zhHans": "UX-18 勇氣",
+      "ja": "UX-18 ブレイブ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 10,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-097167-03",
+    "category": "mainBlade",
+    "series": "UX",
+    "setID": "UX-18-03",
+    "type": "attack",
+    "releaseDate": "2025-12-27",
+    "rotation": "right",
+    "tags": [
+      "UX"
+    ],
+    "names": {
+      "en": "UX-18-03 BRUSH",
+      "enDisplay": "UX-18-03 BRUSH",
+      "zhHk": "UX-18-03 兇尾",
+      "zhHant": "UX-18-03 九尾",
+      "ja": "UX-18-03 ブラッシュ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 15,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in UX-18-03 PEGASUSBRUSHM 3-85W.\\nThe structure is made up of nine BLADES that increase in size in stages, allowing for a series of strikes as well as strong attacks.",
+      "zhHant": "UX-18-03 天馬九尾M 3-85W中收錄。\\n逐漸加大的9枚戰刃，使其在進行連打的同時，也具備強力打擊的能力。",
+      "ja": "UX-18-03 ペガサスブラッシュM 3-85Wに収録。\\n段階的に大きくなる9枚刃で連打しつつ強攻撃も可能な構造。"
+    }
+  },
+  {
+    "id": "MB-PRD-097167-04",
+    "category": "mainBlade",
+    "series": "UX",
+    "setID": "UX-18-04",
+    "type": "attack",
+    "releaseDate": "2025-12-27",
+    "rotation": "right",
+    "tags": [
+      "UX"
+    ],
+    "names": {
+      "en": "UX-18-04 BRAVE",
+      "enDisplay": "UX-18-04 BRAVE",
+      "zhHk": "UX-18-04 勇者",
+      "zhHant": "UX-18-04 勇氣",
+      "ja": "UX-18-04 ブレイブ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 10,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in UX-18-04 SOLBRAVEC 9-70TP.\\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​",
+      "zhHant": "UX-18-04 焰神勇氣C 9-70TPF中收錄。\\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。",
+      "ja": "UX-18-04 ソルブレイブC 9-70TPに収録。\\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-994350-00R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "attack",
+    "releaseDate": "2025-11-13",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "FANG",
+      "enDisplay": "FANG",
+      "zhHk": "CX-00 獠牙 紅色版",
+      "zhHant": "CX-00 獠牙 火紅版",
+      "zhHans": "CX-00 獠牙 火紅版",
+      "ja": "CX-00 ファング レッドVer."
+    },
+    "stats": {
+      "attack": 35,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-994350-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-38",
+    "type": "attack",
+    "releaseDate": "2025-11-13",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "FANG",
+      "enDisplay": "BXG-38 FANG",
+      "zhHk": "BXG-38 獠牙 紅色版",
+      "zhHant": "BXG-38 獠牙 火紅版",
+      "zhHans": "BXG-38 獠牙 火紅版",
+      "ja": "BXG-38 ファング レッドVer."
+    },
+    "stats": {
+      "attack": 35,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-38 LEONFANGT 4-60A Red Ver.\nDesigned to sap the opponent's STAMINA through its four downward-pointing, serrated BLADES.",
+      "zhHant": "BXG-38 雄獅獠牙T 4-60A 火紅Ver.中收錄。\n採用向下尖鋸齒形的4枚戰刃設計，用於削減對手的持久力。",
+      "ja": "BXG-38 レオンファングT 4-60A レッドVer.に収録。\n下向きにギザギザ尖った形状の4枚刃により、相手のスタミナを削る設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-098775-01R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2025-11-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "MIGHT",
+      "enDisplay": "MIGHT",
+      "zhHk": "CX-11 霸權 金屬塗層:黑色",
+      "zhHant": "CX-11 威能 金屬塗層:闇黑",
+      "zhHans": "CX-11 威能 金屬塗層:闇黑",
+      "ja": "CX-11 マイト メタルコート:ブラック"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 25,
+      "stamina": 25,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-995678-00R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2025-09-27",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "ECLIPSE",
+      "enDisplay": "ECLIPSE",
+      "zhHk": "CX-09 光噬",
+      "zhHant": "CX-09 滅世",
+      "zhHans": "CX-09 滅世",
+      "ja": "CX-09 エクリプス"
+    },
+    "stats": {
+      "attack": 20,
+      "defense": 30,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-930907-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-43",
+    "type": "stamina",
+    "releaseDate": "2025-08-09",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "ARC",
+      "enDisplay": "BXG-43 ARC",
+      "zhHk": "BXG-43 弧光 金屬塗層:黑色",
+      "zhHant": "BXG-43 至尊 金屬塗層:闇黑",
+      "zhHans": "BXG-43 至尊 金屬塗層:闇黑",
+      "ja": "BXG-43 アーク メタルコート:ブラック"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 45,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-43 WIZARDARCR 4-55LO Metallic Coat: Black.\nDesigned to create strong centrifugal force with two arc-shaped BLADES that place the metal weight on the outside.",
+      "zhHant": "BXG-43 魔導至尊R 4-55LO 金屬塗層:闇黑中收錄。\n將金屬的重量配置在外面的同時，能夠藉由兩個弧形戰刃產生強大的離心力。",
+      "ja": "BXG-43 ウィザードアークR 4-55LO メタルコート:ブラックに収録。\nメタルの重量を外側に配置した円弧状の２枚刃で強い遠心力を生み出す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-982432-03",
+    "category": "mainBlade",
+    "series": "UX",
+    "setID": "UX-15-03",
+    "type": "attack",
+    "releaseDate": "2025-08-09",
+    "rotation": "right",
+    "tags": [
+      "UX"
+    ],
+    "names": {
+      "en": "UX-15-03 BRAVE",
+      "enDisplay": "UX-15-03 BRAVE",
+      "zhHk": "UX-15-03 勇者",
+      "zhHant": "UX-15-03 勇氣",
+      "ja": "UX-15-03 ブレイブ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 10,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in UX-15-03 HELLSBRAVEJ 3-60GF.\\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​",
+      "zhHant": "UX-15-03 惡魔勇氣J 3-60GF中收錄。\\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。",
+      "ja": "UX-15-03 ヘルズブレイブJ 3-60GFに収録。\\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-930495-00R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "attack",
+    "releaseDate": "2025-08-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BLAST",
+      "enDisplay": "BLAST",
+      "zhHk": "CX-00 轟裂 金屬塗層:紅色",
+      "zhHant": "CX-00 爆擊 金屬塗層:火紅",
+      "zhHans": "CX-00 爆擊 金屬塗層:火紅",
+      "ja": "CX-00 ブラスト メタルコート:レッド"
+    },
+    "stats": {
+      "attack": 50,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-930495-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-45",
+    "type": "attack",
+    "releaseDate": "2025-08-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BLAST",
+      "enDisplay": "BXG-45 BLAST",
+      "zhHk": "BXG-45 轟裂 金屬塗層:紅色",
+      "zhHant": "BXG-45 爆擊 金屬塗層:火紅",
+      "zhHans": "BXG-45 爆擊 金屬塗層:火紅",
+      "ja": "BXG-45 ブラスト メタルコート:レッド"
+    },
+    "stats": {
+      "attack": 50,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-45 PEGASUSBLASTATr Metallic Coat: Red.\nExcellent at bouncing off opponents with its three streamlined, heavy BLADES. The metal has been painted to improve performance.",
+      "zhHant": "BXG-45 天馬爆擊ATr 金屬塗層:火紅中收錄。\n流線型重裝三枚戰刃，強化擊飛力。鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXG-45 ペガサスブラストATr メタルコート:レッドに収録。\n流線形の重厚な3枚刃で相手を弾き飛ばすことに優れる。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-956976-00R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "attack",
+    "releaseDate": "2025-07-19",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BLAST",
+      "enDisplay": "BLAST",
+      "zhHk": "CX-07 轟裂 金屬塗層:綠色",
+      "zhHant": "CX-07 爆擊 金屬塗層:碧綠",
+      "zhHans": "CX-07 爆擊 金屬塗層:碧綠",
+      "ja": "CX-07 ブラスト メタルコート:グリーン"
+    },
+    "stats": {
+      "attack": 50,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-954316-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-14",
+    "type": "attack",
+    "releaseDate": "2025-07-17",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "VOLT",
+      "enDisplay": "BXH-14 VOLT",
+      "zhHk": "BXH-14 雷動 金屬塗層:金色",
+      "zhHant": "BXH-14 伏特 金屬塗層:燦金",
+      "zhHans": "BXH-14 伏特 金屬塗層:燦金",
+      "ja": "BXH-14 ボルト メタルコート:ゴールド"
+    },
+    "stats": {
+      "attack": 45,
+      "defense": 15,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-14 VALKYRIEVOLTS 4-70V Metallic Coat: Gold.\nDesigned with a large 3-BLADE smash shape and aerodynamic structure. The metal has been painted to improve performance.",
+      "zhHant": "BXH-14 戰神伏特S 4-70V 金屬塗層:燦金中收錄。\n具備衝擊型大型三枚戰刃與空氣力學結構設計。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXH-14 ワルキューレボルトS 4-70V メタルコート:ゴールドに収録。\nスマッシュ形状の大型3枚刃と空力構造を併せ持った設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-993889-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXC-14",
+    "releaseDate": "2025-07-15",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "AssistBlade/J",
+      "enDisplay": "BXC-14 AssistBlade/J"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-993872-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXC-13",
+    "type": "stamina",
+    "releaseDate": "2025-06-13",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "ARC",
+      "enDisplay": "BXC-13 ARC",
+      "zhHk": "BXC-13 弧光 金屬塗層:藍色",
+      "zhHant": "BXC-13 至尊 金屬塗層:水藍",
+      "zhHans": "BXC-13 至尊 金屬塗層:水藍",
+      "ja": "BXC-13 アーク メタルコート:ブルー"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 45,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXC-13 DRANARCS 2-70K Metallic Coat: Blue.\nDesigned to create strong centrifugal force with two arc-shaped BLADES that place the metal weight on the outside. Metal is painted and performance is improved.",
+      "zhHant": "BXC-13 蒼龍至尊S 2-70K 金屬塗層:水藍中收錄。\n將金屬的重量配置在外面的同時，能夠藉由兩個弧形戰刃產生強大的離心力。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXC-13 ドランアークS 2-70K メタルコート:ブルーに収録。\nメタルの重量を外側に配置した円弧状の２枚刃で強い遠心力を生み出す設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-953715-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-17",
+    "releaseDate": "2025-05-14",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "ロックチップドランクリアブラックVer.",
+      "enDisplay": "BXH-17 ロックチップドランクリアブラックVer."
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-EVE-982524-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-16-01",
+    "type": "attack",
+    "releaseDate": "2025-05-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BRAVE",
+      "enDisplay": "BXH-16-01 BRAVE",
+      "zhHk": "BXH-16-01 勇者 金屬塗層:金色",
+      "zhHant": "BXH-16-01 勇氣 金屬塗層:燦金",
+      "zhHans": "BXH-16-01 勇氣 金屬塗層:燦金",
+      "ja": "BXH-16-01 ブレイブ メタルコート:ゴールド"
+    },
+    "stats": {
+      "attack": 45,
+      "defense": 15,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-16-01 DRANBRAVES 6-60V Metallic Coat: Gold.\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​Metal is painted and performance is improved.",
+      "zhHant": "BXH-16-01 蒼龍勇氣S 6-60V 金屬塗層:燦金中收錄。\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXH-16-01 ドランブレイブS 6-60V メタルコート:ゴールドに収録。\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-EVE-982524-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-16-02",
+    "type": "attack",
+    "releaseDate": "2025-05-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BRAVE",
+      "enDisplay": "BXH-16-02 BRAVE",
+      "zhHk": "BXH-16-02 勇者 金屬塗層:銀色",
+      "zhHant": "BXH-16-02 勇氣 金屬塗層:白銀",
+      "zhHans": "BXH-16-02 勇氣 金屬塗層:白銀",
+      "ja": "BXH-16-02 ブレイブ メタルコート:シルバー"
+    },
+    "stats": {
+      "attack": 45,
+      "defense": 15,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-16-02 DRANBRAVES 6-60V Metallic Coat: Silver.\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​Metal is painted and performance is improved.",
+      "zhHant": "BXH-16-02 蒼龍勇氣S 6-60V 金屬塗層:白銀中收錄。\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXH-16-02 ドランブレイブS 6-60V メタルコート:シルバーに収録。\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-EVE-982524-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-16-03",
+    "type": "attack",
+    "releaseDate": "2025-05-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BRAVE",
+      "enDisplay": "BXH-16-03 BRAVE",
+      "zhHk": "BXH-16-03 勇者 金屬塗層:銅色",
+      "zhHant": "BXH-16-03 勇氣 金屬塗層:黃銅",
+      "zhHans": "BXH-16-03 勇氣 金屬塗層:黃銅",
+      "ja": "BXH-16-03 ブレイブ メタルコート:ブロンズ"
+    },
+    "stats": {
+      "attack": 45,
+      "defense": 15,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-16-03 DRANBRAVES 6-60V Metallic Coat: Bronze.\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​Metal is painted and performance is improved.",
+      "zhHant": "BXH-16-03 蒼龍勇氣S 6-60V 金屬塗層:黃銅中收錄。\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXH-16-03 ドランブレイブS 6-60V メタルコート:ブロンズに収録。\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-939627-01R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2025-04-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "REAPER",
+      "enDisplay": "REAPER",
+      "zhHk": "CX-05 死神",
+      "zhHant": "CX-05 獵魂",
+      "zhHans": "CX-05 獵魂",
+      "ja": "CX-05 リーパー"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 10,
+      "stamina": 25,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-939627-03R",
+    "category": "mainBlade",
+    "series": "CX",
+    "type": "stamina",
+    "releaseDate": "2025-04-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "ARC",
+      "enDisplay": "ARC",
+      "zhHk": "CX-05 弧光",
+      "zhHant": "CX-05 至尊",
+      "zhHans": "CX-05 至尊",
+      "ja": "CX-05 アーク"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 10,
+      "stamina": 40,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-EVE-958772-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-15",
+    "type": "defense",
+    "releaseDate": "2025-03-29",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "DARK",
+      "enDisplay": "BXH-15 DARK",
+      "zhHk": "BXH-15 幽暗 金屬塗層:金色",
+      "zhHant": "BXH-15 幽冥 金屬塗層:燦金",
+      "zhHans": "BXH-15 幽冥 金屬塗層:燦金",
+      "ja": "BXH-15 ダーク メタルコート:ゴールド"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 45,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-15 PERSEUSDARKB 6-80W Metallic Coat: Gold.\nDesigned to receive and repel attacks with 6 continuous BLADES in a wavy shape. Metal is painted and performance is improved.",
+      "zhHant": "BXH-15 英仙幽冥B 6-80W 金屬塗層:燦金中收錄。\n波浪形的連打六枚戰刃可以接收並反彈對手攻擊。藉由鋼鐵塗裝讓性能大幅上升。",
+      "ja": "BXH-15 ペルセウスダークB 6-80W メタルコート:ゴールドに収録。\n波打った形状の連打6枚刃で攻撃を受け止め、弾き返す設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-612512-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-79",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Fort",
+      "enDisplay": "BXG-79 Fort",
+      "zhHk": "BXG-79 要塞",
+      "zhHant": "BXG-79 要塞",
+      "zhHans": "BXG-79 要塞",
+      "ja": "BXG-79 フォート"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-801434-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-80",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Wriggle",
+      "enDisplay": "BXG-80 Wriggle",
+      "zhHk": "BXG-80 扭動",
+      "zhHant": "BXG-80 扭動",
+      "zhHans": "BXG-80 扭動",
+      "ja": "BXG-80 リグル"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-836947-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXG-81",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Antlers",
+      "enDisplay": "BXG-81 Antlers",
+      "zhHk": "BXG-81 鹿角",
+      "zhHant": "BXG-81 鹿角",
+      "zhHans": "BXG-81 鹿角",
+      "ja": "BXG-81 アントラーズ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-671693-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "BXH-23",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Brave",
+      "enDisplay": "BXH-23 Brave",
+      "zhHk": "BXH-23 勇氣",
+      "zhHant": "BXH-23 勇氣",
+      "zhHans": "BXH-23 勇氣",
+      "ja": "BXH-23 ブレイブ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "MB-PRD-939597-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-01",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-01 BRAVE",
+      "enDisplay": "CX-01 CX-01 BRAVE",
+      "zhHk": "CX-01 勇者",
+      "zhHant": "CX-01 勇氣",
+      "ja": "CX-01 ブレイブ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 10,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-01 DRANBRAVES 6-60V.\\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​",
+      "zhHant": "CX-01 蒼龍勇氣S 6-60V中收錄。\\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。",
+      "ja": "CX-01 ドランブレイブS 6-60Vに収録。\\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-939603-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-02",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-02 ARC",
+      "enDisplay": "CX-02 CX-02 ARC",
+      "zhHk": "CX-02 弧光",
+      "zhHant": "CX-02 至尊",
+      "ja": "CX-02 アーク"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 10,
+      "stamina": 40,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-02 WIZARDARCR 4-55LO.\\nDesigned to create strong centrifugal force with two arc-shaped BLADES that place the metal weight on the outside.",
+      "zhHant": "CX-02 魔導至尊R 4-55LO中收錄。\\n將金屬的重量配置在外面的同時，能夠藉由兩個弧形戰刃產生強大的離心力。",
+      "ja": "CX-02 ウィザードアークR 4-55LOに収録。\\nメタルの重量を外側に配置した円弧状の２枚刃で強い遠心力を生み出す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-939610-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-03",
+    "type": "defense",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-03 DARK",
+      "enDisplay": "CX-03 CX-03 DARK",
+      "zhHk": "CX-03 幽暗",
+      "zhHant": "CX-03 幽冥",
+      "ja": "CX-03 ダーク"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 40,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-03 PERSEUSDARKB 6-80W.\\nDesigned to receive and repel attacks with 6 continuous BLADES in a wavy shape.",
+      "zhHant": "CX-03 英仙幽冥B 6-80W中收錄。\\n波浪形的連打六枚戰刃可以接收並反彈對手攻擊。",
+      "ja": "CX-03 ペルセウスダークB 6-80Wに収録。\\n波打った形状の連打6枚刃で攻撃を受け止め、弾き返す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-939634-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-04-01",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-04-01 BRAVE",
+      "enDisplay": "CX-04-01 CX-04-01 BRAVE",
+      "zhHk": "CX-04-01 勇者",
+      "zhHant": "CX-04-01 勇氣",
+      "ja": "CX-04-01 ブレイブ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 10,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-04-01 DRANBRAVES 6-60V Special Ver.\\nA design that combines three large upper BLADES with an aerodynamic structure that creates downforce.​",
+      "zhHant": "CX-04-01 蒼龍勇氣S 6-60V 特別Ver.中收錄。\\n藉由三枚大型上切刀刃，能夠產生下壓威力的空氣動力學結構。",
+      "ja": "CX-04-01 ドランブレイブS 6-60V スペシャルVer.に収録。\\n３枚の大型アッパー刃に、ダウンフォースを生み出す空力構造をかけ合わせた設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-939634-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-04-02",
+    "type": "defense",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-04-02 DARK",
+      "enDisplay": "CX-04-02 CX-04-02 DARK",
+      "zhHk": "CX-04-02 幽暗",
+      "zhHant": "CX-04-02 幽冥",
+      "ja": "CX-04-02 ダーク"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 40,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-04-02 PERSEUSDARKB 6-80W Special Ver.\\nDesigned to receive and repel attacks with 6 continuous BLADES in a wavy shape.",
+      "zhHant": "CX-04-02 英仙幽冥B 6-80W 特別Ver.中收錄。\\n波浪形的連打六枚戰刃可以接收並反彈對手攻擊。",
+      "ja": "CX-04-02 ペルセウスダークB 6-80W スペシャルVer.に収録。\\n波打った形状の連打6枚刃で攻撃を受け止め、弾き返す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-939627-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-05-01",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-05-01 REAPER",
+      "enDisplay": "CX-05-01 CX-05-01 REAPER",
+      "zhHk": "CX-05-01 死神",
+      "zhHant": "CX-05-01 獵魂",
+      "ja": "CX-05-01 リーパー"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 10,
+      "stamina": 25,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-05-01 HELLSREAPERT 4-70K.\\nFour BLADES with an undulating smash shape, designed to disorientate the opponent with a series of strikes.",
+      "zhHant": "CX-05-01 惡魔獵魂T 4-70K中收錄。\\n高低交錯的4枚戰刃，是能夠發動連擊破壞對手攻勢的設計。",
+      "ja": "CX-05-01 ヘルズリーパーT 4-70Kに収録。\\n起伏のあるスマッシュ形状の4枚刃で、連打により相手の体勢を崩す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-939627-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-05-02",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-05-02 REAPER",
+      "enDisplay": "CX-05-02 CX-05-02 REAPER",
+      "zhHk": "CX-05-02 死神",
+      "zhHant": "CX-05-02 獵魂",
+      "ja": "CX-05-02 リーパー"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 10,
+      "stamina": 25,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-05-02 RHINOREAPERC 4-55D.\\nFour BLADES with an undulating smash shape, designed to disorientate the opponent with a series of strikes.",
+      "zhHant": "CX-05-02 戰犀獵魂C 4-55D中收錄。\\n高低交錯的4枚戰刃，是能夠發動連擊破壞對手攻勢的設計。",
+      "ja": "CX-05-02 ライノリーパーC 4-55Dに収録。\\n起伏のあるスマッシュ形状の4枚刃で、連打により相手の体勢を崩す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-939627-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-05-03",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-05-03 ARC",
+      "enDisplay": "CX-05-03 CX-05-03 ARC",
+      "zhHk": "CX-05-03 弧光",
+      "zhHant": "CX-05-03 至尊",
+      "ja": "CX-05-03 アーク"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 10,
+      "stamina": 40,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-05-03 HELLSARCT 3-85O.\\nDesigned to create strong centrifugal force with two arc-shaped BLADES that place the metal weight on the outside.",
+      "zhHant": "CX-05-03 惡魔至尊T 3-85O中收錄。\\n將金屬的重量配置在外面的同時，能夠藉由兩個弧形戰刃產生強大的離心力。",
+      "ja": "CX-05-03 ヘルズアークT 3-85Oに収録。\\nメタルの重量を外側に配置した円弧状の２枚刃で強い遠心力を生み出す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-956969-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-06-01",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-06-01 BRUSH",
+      "enDisplay": "CX-06-01 CX-06-01 BRUSH",
+      "zhHk": "CX-06-01 兇尾",
+      "zhHant": "CX-06-01 九尾",
+      "ja": "CX-06-01 ブラッシュ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 15,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-06-01 FOXBRUSHJ 9-70GR.\\nThe structure is made up of nine BLADES that increase in size in stages, allowing for a series of strikes as well as strong attacks.",
+      "zhHant": "CX-06-01 極狐九尾J 9-70GR中收錄。\\n逐漸加大的9枚戰刃，使其在進行連打的同時，也具備強力打擊的能力。",
+      "ja": "CX-06-01 フォックスブラッシュJ 9-70GRに収録。\\n段階的に大きくなる9枚刃で連打しつつ強攻撃も可能な構造。"
+    }
+  },
+  {
+    "id": "MB-PRD-956969-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-06-02",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-06-02 BRUSH",
+      "enDisplay": "CX-06-02 CX-06-02 BRUSH",
+      "zhHk": "CX-06-02 兇尾",
+      "zhHant": "CX-06-02 九尾",
+      "ja": "CX-06-02 ブラッシュ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 15,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-06-02 FOXBRUSHJ 0-80DB.\\nThe structure is made up of nine BLADES that increase in size in stages, allowing for a series of strikes as well as strong attacks.",
+      "zhHant": "CX-06-02 極狐九尾J 0-80DB中收錄。\\n逐漸加大的9枚戰刃，使其在進行連打的同時，也具備強力打擊的能力。",
+      "ja": "CX-06-02 フォックスブラッシュJ 0-80DBに収録。\\n段階的に大きくなる9枚刃で連打しつつ強攻撃も可能な構造。"
+    }
+  },
+  {
+    "id": "MB-PRD-956969-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-06-03",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-06-03 BRUSH",
+      "enDisplay": "CX-06-03 CX-06-03 BRUSH",
+      "zhHk": "CX-06-03 兇尾",
+      "zhHant": "CX-06-03 九尾",
+      "ja": "CX-06-03 ブラッシュ"
+    },
+    "stats": {
+      "attack": 40,
+      "defense": 15,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-06-03 FOXBRUSHJ 2-60U.\\nThe structure is made up of nine BLADES that increase in size in stages, allowing for a series of strikes as well as strong attacks.",
+      "zhHant": "CX-06-03 極狐九尾J 2-60U中收錄。\\n逐漸加大的9枚戰刃，使其在進行連打的同時，也具備強力打擊的能力。",
+      "ja": "CX-06-03 フォックスブラッシュJ 2-60Uに収録。\\n段階的に大きくなる9枚刃で連打しつつ強攻撃も可能な構造。"
+    }
+  },
+  {
+    "id": "MB-PRD-956976-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-07",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-07 BLAST Metallic Coat: Green",
+      "enDisplay": "CX-07 CX-07 BLAST Metallic Coat: Green",
+      "zhHk": "CX-07 轟裂 金屬塗層:綠色",
+      "zhHant": "CX-07 爆擊 金屬塗層:碧綠",
+      "ja": "CX-07 ブラスト メタルコート:グリーン"
+    },
+    "stats": {
+      "attack": 50,
+      "defense": 10,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-07 PEGASUSBLASTATr Metallic Coat: Green.\\nExcellent at bouncing off opponents with its three streamlined, heavy BLADES. The metal has been painted to improve performance.",
+      "zhHant": "CX-07 天馬爆擊ATr 金屬塗層:碧綠中收錄。\\n流線型重裝三枚戰刃，強化擊飛力。鋼鐵塗裝讓性能大幅上升。",
+      "ja": "CX-07 ペガサスブラストATr メタルコート:グリーンに収録。\\n流線形の重厚な3枚刃で相手を弾き飛ばすことに優れる。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-956983-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-08-01",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-08-01 FLAME",
+      "enDisplay": "CX-08-01 CX-08-01 FLAME",
+      "zhHk": "CX-08-01 烈焰",
+      "zhHant": "CX-08-01 烈焰",
+      "ja": "CX-08-01 フレイム"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 15,
+      "stamina": 40,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-08-01 CERBERUSFLAMEW 5-80WB.\\nSmooth circular shape, low aerodynamic drag, and excellent endurance performance.",
+      "zhHant": "CX-08-01 魔犬烈焰W 5-80WB中收錄。\\n滑順的圓形，大幅降低空氣阻力，實現極致持久力。",
+      "ja": "CX-08-01 ケルベロスフレイムW 5-80WBに収録。\\n滑らかな円形状で空気抵抗が少なく、持久性能に優れる。"
+    }
+  },
+  {
+    "id": "MB-PRD-956983-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-08-02",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-08-02 FLAME",
+      "enDisplay": "CX-08-02 CX-08-02 FLAME",
+      "zhHk": "CX-08-02 烈焰",
+      "zhHant": "CX-08-02 烈焰",
+      "ja": "CX-08-02 フレイム"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 15,
+      "stamina": 40,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-08-02 WHALEFLAMEM 3-85HT.\\nSmooth circular shape, low aerodynamic drag, and excellent endurance performance.",
+      "zhHant": "CX-08-02 巨鯨烈焰M 3-85HT中收錄。\\n滑順的圓形，大幅降低空氣阻力，實現極致持久力。",
+      "ja": "CX-08-02 ホエールフレイムM 3-85HTに収録。\\n滑らかな円形状で空気抵抗が少なく、持久性能に優れる。"
+    }
+  },
+  {
+    "id": "MB-PRD-956983-03",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-08-03",
+    "type": "defense",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-08-03 DARK",
+      "enDisplay": "CX-08-03 CX-08-03 DARK",
+      "zhHk": "CX-08-03 幽暗",
+      "zhHant": "CX-08-03 幽冥",
+      "ja": "CX-08-03 ダーク"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 40,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-08-03 CERBERUSDARKW 1-60F.\\nDesigned to receive and repel attacks with 6 continuous BLADES in a wavy shape.",
+      "zhHant": "CX-08-03 魔犬幽冥W 1-60F中收錄。\\n波浪形的連打六枚戰刃可以接收並反彈對手攻擊。",
+      "ja": "CX-08-03 ケルベロスダークW 1-60Fに収録。\\n波打った形状の連打6枚刃で攻撃を受け止め、弾き返す設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-995678-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-09",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-09 ECLIPSE",
+      "enDisplay": "CX-09 CX-09 ECLIPSE",
+      "zhHk": "CX-09 光噬",
+      "zhHant": "CX-09 滅世",
+      "ja": "CX-09 エクリプス"
+    },
+    "stats": {
+      "attack": 30,
+      "defense": 20,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-09 SOLECLIPSED 5-70TK.\\nA BLADE that can be changed into two modes by flipping it over. In upper mode, the five-blade BLADE is excellent for attacks that bounce off opponents, while in smash mode, the ten-blade BLADE is excellent for defence that knocks off opponents' attacks.",
+      "zhHant": "CX-09 焰神滅世D 5-70TK中收錄。\\n可透過翻轉切換兩種模式的戰刃。上勾模式採用五枚戰刃，擅長將對手擊飛；猛擊模式採用十枚刀刃，擅長化解對手的攻擊。",
+      "ja": "CX-09 ソルエクリプスD 5-70TKに収録。\\n裏返すことで2つのモードにチェンジ可能なブレード。アッパーモードでは５枚刃により相手を弾き飛ばす攻撃に優れる。スマッシュモードでは10枚刃により相手を叩落とす防御に優れる。"
+    }
+  },
+  {
+    "id": "MB-PRD-097242-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-10",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-10 HUNT",
+      "enDisplay": "CX-10 CX-10 HUNT",
+      "zhHk": "CX-10 狩獵",
+      "zhHant": "CX-10 狩獵",
+      "ja": "CX-10 ハント"
+    },
+    "stats": {
+      "attack": 20,
+      "defense": 10,
+      "stamina": 30,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-10 WOLFHUNTF 0-60DB.\\nA smooth-shaped rapid-strike BLADE with weight concentrated around the BLADE's periphery, achieving both high endurance and offensive performance.",
+      "zhHant": "CX-10 銀狼狩獵F 0-60DB中收錄。\\n在戰刃外圈集中重量，並採用流線型的連打戰刃設計，實現了高續航與攻擊性能兼備的設計。",
+      "ja": "CX-10 ウルフハントF 0-60DBに収録。\\nブレード外周に重量を寄せた滑らかな形状の連打刃で、高い持久性能と攻撃性能を両立した設計。"
+    }
+  },
+  {
+    "id": "MB-PRD-098775-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-11-01",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-11-01 MIGHT Metallic Coat: Black",
+      "enDisplay": "CX-11-01 CX-11-01 MIGHT Metallic Coat: Black",
+      "zhHk": "CX-11-01 霸權 金屬塗層:黑色",
+      "zhHant": "CX-11-01 威能 金屬塗層:闇黑",
+      "ja": "CX-11-01 マイト メタルコート:ブラック"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 25,
+      "stamina": 25,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-11-01 EMPERORMIGHTHOp Metallic Coat: Black.\\nA heavyweight eight-bladed design featuring multi-faceted, sharp-angled edges on the sides to reduce the opponent's rotational force. The metal has been painted to enhance performance.",
+      "zhHant": "CX-11-01 帝王威能HOp 金屬塗層:闇黑中收錄。\\n側面採多面銳角形狀的重量級8枚戰刃，設計用於削弱對手的旋轉力。金屬部分經塗裝後，性能亦有所提升。",
+      "ja": "CX-11-01 エンペラーマイトHOp メタルコート:ブラックに収録。\\n側面に多面の鋭角形状を持つ重量級の8枚刃で、相手の回転力を削る設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-096153-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-12",
+    "type": "defense",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-12 FLARE Metallic Coat: Red",
+      "enDisplay": "CX-12 CX-12 FLARE Metallic Coat: Red",
+      "zhHk": "CX-12 炎光 金屬塗層:紅色",
+      "zhHant": "CX-12 閃焰 金屬塗層:火紅",
+      "ja": "CX-12 フレア メタルコート:レッド"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 40,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-12 PHOENIXFLAREZ 9-80WW Metallic Coat: Red..\\nDesigned for excellent counter performance using 15 thick BLADES with high rapid-strike capability. The metal is coated to enhance performance.",
+      "zhHant": "CX-12 鳳凰閃焰Z 9-80WW 金屬塗層:火紅中收錄。\\n具備高連打性能的厚實15枚戰刃，擁有出色的反擊設計。金屬部分經過塗裝，進一步提升了性能。",
+      "ja": "CX-12 フェニックスフレアZ 9-80WW メタルコート:レッドに収録。\\n連打性能の高い厚みのある15枚刃によるカウンターに優れた設計。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "MB-PRD-097259-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-13",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-13 B／BLITZ",
+      "enDisplay": "CX-13 CX-13 B／BLITZ",
+      "zhHk": "CX-13 B／閃擊",
+      "zhHant": "CX-13 B／閃擊",
+      "ja": "CX-13 B／ブリッツ"
+    },
+    "stats": {
+      "attack": 35,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-13 BAHAMUTBLITZBK 1-50I.\\n",
+      "zhHant": "CX-13 龍王閃擊BK 1-50I中收錄。\\n",
+      "ja": "CX-13 バハムートブリッツBK 1-50Iに収録。\\n"
+    }
+  },
+  {
+    "id": "MB-PRD-097266-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-14",
+    "type": "defense",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-14 G／FORTRESS",
+      "enDisplay": "CX-14 CX-14 G／FORTRESS",
+      "zhHk": "CX-14 G／堡壘",
+      "zhHant": "CX-14 G／堡壘",
+      "ja": "CX-14 G／フォートレス"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 30,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-14 KNIGHTFORTRESSGV 8-70UN.\\n",
+      "zhHant": "CX-14騎士堡壘GV 8-70UN中收錄。\\n",
+      "ja": "CX-14 ナイトフォートレスGV 8-70UNに収録。\\n"
+    }
+  },
+  {
+    "id": "MB-PRD-097273-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-15",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-15 F／RAGE",
+      "enDisplay": "CX-15 CX-15 F／RAGE",
+      "zhHk": "CX-15 F／狂怒",
+      "zhHant": "CX-15 F／狂怒",
+      "ja": "CX-15 F／レイジ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 30,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-15 RAGNARAGEFE 4-55Y.\\n",
+      "zhHant": "CX-15 邪神狂怒FE 4-55Y中收錄。\\n",
+      "ja": "CX-15 ラグナレイジFE 4-55Yに収録。\\n"
+    }
+  },
+  {
+    "id": "MB-PRD-097280-00",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-16",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-16 B／BLITZ Special Ver.",
+      "enDisplay": "CX-16 CX-16 B／BLITZ Special Ver.",
+      "zhHk": "CX-16 B／閃擊 特別版",
+      "zhHant": "CX-16 B／閃擊 異色版",
+      "ja": "CX-16 B／ブリッツ スペシャルVer."
+    },
+    "stats": {
+      "attack": 35,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-16 BAHAMUTBLITZBK 1-50I Special Ver.\\n",
+      "zhHant": "CX-16 龍王閃擊BK 1-50I 異色版中收錄。\\n",
+      "ja": "CX-16 バハムートブリッツBK 1-50I スペシャルVer.に収録。\\n"
+    }
+  },
+  {
+    "id": "MB-PRD-096146-01",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-17-01",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-01 P／DELTA",
+      "enDisplay": "CX-17-01 CX-17-01 P／DELTA",
+      "zhHk": "CX-17-01 P／三極",
+      "zhHant": "CX-17-01 P／極變",
+      "ja": "CX-17-01 P／デルタ"
+    },
+    "stats": {
+      "attack": 23,
+      "defense": 22,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-01 ユニコーンデルタPO 3-60GU.\\n",
+      "zhHant": "CX-17-01 獨角獸三極PO 3-60GU中收錄。\\n",
+      "ja": "CX-17-01 ユニコーンデルタPO 3-60GUに収録。\\n"
+    }
+  },
+  {
+    "id": "MB-PRD-096146-02",
+    "category": "mainBlade",
+    "series": "CX",
+    "setID": "CX-17-02",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-02 P／DELTA",
+      "enDisplay": "CX-17-02 CX-17-02 P／DELTA",
+      "zhHk": "CX-17-02 P／三極",
+      "zhHant": "CX-17-02 P／極變",
+      "ja": "CX-17-02 P／デルタ"
+    },
+    "stats": {
+      "attack": 23,
+      "defense": 22,
+      "stamina": 15,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-02 ユニコーンデルタPO 1-80GR.\\n",
+      "zhHant": "CX-17-02 獨角獸三極PO 1-80GR中收錄。\\n",
+      "ja": "CX-17-02 ユニコーンデルタPO 1-80GRに収録。\\n"
+    }
+  }
+]

@@ -1,0 +1,700 @@
+[
+  {
+    "id": "OV-PRD-990012-00",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "BXG-64",
+    "type": "attack",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "B",
+      "enDisplay": "BXG-64 B",
+      "zhHk": "BXG-64 B",
+      "zhHant": "BXG-64 B",
+      "zhHans": "BXG-64 B",
+      "ja": "BXG-64 B"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 5,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-64 Blitz Bahamut BK 1-50I Metallic Coat: Black. A design that enhances playability by shifting the centre of gravity.",
+      "zhHant": "BXG-64 龍王閃擊 BK1-50I 金屬塗層:闇黑中收錄。 藉由偏移重心提升擊飛性能的設計。",
+      "ja": "BXG-64 バハムートブリッツBK 1-50I メタルコート:ブラックに収録。 重心を偏らせることで弾き性能を向上させた設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-077596-01",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-20-01",
+    "releaseDate": "2026-11-21",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "W",
+      "enDisplay": "CX-20-01 W",
+      "zhHk": "CX-20-01 W",
+      "zhHant": "CX-20-01 W",
+      "zhHans": "CX-20-01 W",
+      "ja": "CX-20-01 W"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-20-01 Customize Set C. The OVER BLADE that forms the upper section. Built on a metal base for increased hardness.",
+      "zhHant": "CX-20-01 豪華改造組 C 中收錄。 負責上部的超越戰刃，以金屬為基底，提升硬度。",
+      "ja": "CX-20-01 カスタマイズセットCに収録。 上部を受け持つオーバーブレード。メタルがベースで、硬度が上昇した。"
+    }
+  },
+  {
+    "id": "OV-PRD-080640-11",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "BXG-70",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "weightGrams": 4,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "F",
+      "enDisplay": "BXG-70 F",
+      "zhHk": "BXG-70-11 F",
+      "zhHant": "BXG-70-11 F",
+      "zhHans": "BXG-70-11 F",
+      "ja": "BXG-70-11 F"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nDesigned with a thin, smooth shape to reduce air resistance while maintaining rotational force.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n採用薄且光滑的造型設計，可降低空氣阻力並維持迴轉力。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\n薄く滑らかな形状で空気抵抗を軽減し、回転力を維持する設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-700700-01",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "BXG-70",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "F",
+      "enDisplay": "BXG-70 F",
+      "zhHk": "BXG-70-01 F",
+      "zhHant": "BXG-70-01 F",
+      "zhHans": "BXG-70-01 F",
+      "ja": "BXG-70-01 F"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nDesigned with a thin, smooth shape to reduce air resistance while maintaining rotational force.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n採用薄且光滑的造型設計，可降低空氣阻力並維持迴轉力。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\n薄く滑らかな形状で空気抵抗を軽減し、回転力を維持する設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-700700-11",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "BXG-70",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "F",
+      "enDisplay": "BXG-70 F",
+      "zhHk": "BXG-70-11 F",
+      "zhHant": "BXG-70-11 F",
+      "zhHans": "BXG-70-11 F",
+      "ja": "BXG-70-11 F"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nDesigned with a thin, smooth shape to reduce air resistance while maintaining rotational force.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n採用薄且光滑的造型設計，可降低空氣阻力並維持迴轉力。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\n薄く滑らかな形状で空気抵抗を軽減し、回転力を維持する設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-080640-01",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "BXG-70-21",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "weightGrams": 4,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "F",
+      "enDisplay": "BXG-70-21 F",
+      "zhHk": "BXG-70-01 F",
+      "zhHant": "BXG-70-01 F",
+      "zhHans": "BXG-70-01 F",
+      "ja": "BXG-70-01 F"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nDesigned with a thin, smooth shape to reduce air resistance while maintaining rotational force.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n採用薄且光滑的造型設計，可降低空氣阻力並維持迴轉力。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\n薄く滑らかな形状で空気抵抗を軽減し、回転力を維持する設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-080626-01",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-19-01",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "T",
+      "enDisplay": "CX-19-01 T",
+      "zhHk": "CX-19-01 T",
+      "zhHant": "CX-19-01 T",
+      "zhHans": "CX-19-01 T",
+      "ja": "CX-19-01 T"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-01 CROCOTREADTQ 5-50GN.\nA rapid-hit shape with a thick inner section, achieving both a stable center of gravity and impact dispersion.",
+      "zhHant": "CX-19-01 鱷魚碾壓TQ 5-50GN中收錄。\n內側厚實的連擊形狀，兼顧重心安定與衝擊分散。",
+      "ja": "CX-19-01 クロコトレッドTQ 5-50GNに収録。\n内側が分厚い連打形状が、重心の安定と衝撃の分散を両立。"
+    }
+  },
+  {
+    "id": "OV-PRD-080626-02",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-19-02",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "T",
+      "enDisplay": "CX-19-02 T",
+      "zhHk": "CX-19-02 T",
+      "zhHant": "CX-19-02 T",
+      "zhHans": "CX-19-02 T",
+      "ja": "CX-19-02 T"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-02 CROCOTREADTQ 5-50GN.\nA rapid-hit shape with a thick inner section, achieving both a stable center of gravity and impact dispersion.",
+      "zhHant": "CX-19-02 鱷魚碾壓TQ 5-50GN中收錄。\n內側厚實的連擊形狀，兼顧重心安定與衝擊分散。",
+      "ja": "CX-19-02 クロコトレッドTQ 5-50GNに収録。\n内側が分厚い連打形状が、重心の安定と衝撃の分散を両立。"
+    }
+  },
+  {
+    "id": "OV-PRD-080626-03",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-19-03",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "T",
+      "enDisplay": "CX-19-03 T",
+      "zhHk": "CX-19-03 T",
+      "zhHant": "CX-19-03 T",
+      "zhHans": "CX-19-03 T",
+      "ja": "CX-19-03 T"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-03 CROCOTREADTQ 5-50GN.\nA rapid-hit shape with a thick inner section, achieving both a stable center of gravity and impact dispersion.",
+      "zhHant": "CX-19-03 鱷魚碾壓TQ 5-50GN中收錄。\n內側厚實的連擊形狀，兼顧重心安定與衝擊分散。",
+      "ja": "CX-19-03 クロコトレッドTQ 5-50GNに収録。\n内側が分厚い連打形状が、重心の安定と衝撃の分散を両立。"
+    }
+  },
+  {
+    "id": "OV-PRD-096177-02",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-18-02",
+    "releaseDate": "2026-06-13",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-02 O",
+      "enDisplay": "CX-18-02 CX-18-02 O",
+      "zhHk": "CX-18-02 O",
+      "zhHant": "CX-18-02 O",
+      "ja": "CX-18-02 O"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "OV-PRD-096177-03",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-18-03",
+    "releaseDate": "2026-06-13",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-03 O",
+      "enDisplay": "CX-18-03 CX-18-03 O",
+      "zhHk": "CX-18-03 O",
+      "zhHant": "CX-18-03 O",
+      "ja": "CX-18-03 O"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "OV-EVE-088899-00",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "BXH-22",
+    "type": "stamina",
+    "releaseDate": "2026-06-06",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "F",
+      "enDisplay": "BXH-22 F",
+      "zhHk": "BXH-22 F",
+      "zhHant": "BXH-22 F",
+      "zhHans": "BXH-22 F",
+      "ja": "BXH-22 F"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "OV-PRD-096146-01R",
+    "category": "overBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "P",
+      "enDisplay": "P",
+      "zhHk": "CX-17 P",
+      "zhHant": "CX-17 P",
+      "zhHans": "CX-17 P",
+      "ja": "CX-17 P"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 7,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "OV-PRD-096146-01RR",
+    "category": "overBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "P",
+      "enDisplay": "P",
+      "zhHk": "CX-17 P",
+      "zhHant": "CX-17 P",
+      "zhHans": "CX-17 P",
+      "ja": "CX-17 P"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 7,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "OV-PRD-096146-02R",
+    "category": "overBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "P",
+      "enDisplay": "P",
+      "zhHk": "CX-17 P",
+      "zhHant": "CX-17 P",
+      "zhHans": "CX-17 P",
+      "ja": "CX-17 P"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 7,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "OV-PRD-096146-02RR",
+    "category": "overBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "P",
+      "enDisplay": "P",
+      "zhHk": "CX-17 P",
+      "zhHant": "CX-17 P",
+      "zhHans": "CX-17 P",
+      "ja": "CX-17 P"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 7,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "OV-PRD-072447-00",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "BXC-19",
+    "type": "attack",
+    "releaseDate": "2026-04-15",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "B",
+      "enDisplay": "BXC-19 B",
+      "zhHk": "BXC-19 B",
+      "zhHant": "BXC-19 B",
+      "zhHans": "BXC-19 B",
+      "ja": "BXC-19 B"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 5,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。\n重心を偏らせることで弾き性能を向上させた設計。",
+      "zhHant": "BXC-19 龍王閃擊BK 1-50I 金屬塗層:黃中收錄。\n藉由偏移重心提升擊飛性能的設計。",
+      "ja": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。\n重心を偏らせることで弾き性能を向上させた設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-097259-00",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-13",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-13 B",
+      "enDisplay": "CX-13 CX-13 B",
+      "zhHk": "CX-13 B",
+      "zhHant": "CX-13 B",
+      "ja": "CX-13 B"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 5,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-13 BAHAMUTBLITZBK 1-50I.\\nA design that enhances playability by shifting the centre of gravity.",
+      "zhHant": "CX-13 龍王閃擊BK 1-50I中收錄。\\n採用偏重心設計，提升擊飛性能。",
+      "ja": "CX-13 バハムートブリッツBK 1-50Iに収録。\\n重心を偏らせることで弾き性能を向上させた設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-097266-00",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-14",
+    "type": "defense",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-14 G",
+      "enDisplay": "CX-14 CX-14 G",
+      "zhHk": "CX-14 G",
+      "zhHant": "CX-14 G",
+      "ja": "CX-14 G"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 10,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-14 KNIGHTFORTRESSGV 8-70UN.\\nThree large BLADES are positioned facing upwards, achieving powerful counter performance that deflects smash attacks from opponents.",
+      "zhHant": "CX-14騎士堡壘GV 8-70UN中收錄。\\n三枚大型戰刃朝上的配置，能強力反彈對手的強烈攻擊，實現強大的反擊性能。",
+      "ja": "CX-14 ナイトフォートレスGV 8-70UNに収録。\\n3枚の大型刃を上向きに配置し、相手からのスマッシュ攻撃を跳ね返す強力なカウンター性能を実現。"
+    }
+  },
+  {
+    "id": "OV-PRD-097273-00",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-15",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-15 F",
+      "enDisplay": "CX-15 CX-15 F",
+      "zhHk": "CX-15 F",
+      "zhHant": "CX-15 F",
+      "ja": "CX-15 F"
+    },
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-15 RAGNARAGEFE 4-55Y.\\nDesigned with a thin, smooth shape to reduce air resistance while maintaining rotational force.",
+      "zhHant": "CX-15 邪神狂怒FE 4-55Y中收錄。\\n採用薄且光滑的造型設計，可降低空氣阻力並維持迴轉力。",
+      "ja": "CX-15 ラグナレイジFE 4-55Yに収録。\\n薄く滑らかな形状で空気抵抗を軽減し、回転力を維持する設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-097280-00",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-16",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-16 B",
+      "enDisplay": "CX-16 CX-16 B",
+      "zhHk": "CX-16 B",
+      "zhHant": "CX-16 B",
+      "ja": "CX-16 B"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 5,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-16 BAHAMUTBLITZBK 1-50I Special Ver.\\nA design that enhances playability by shifting the centre of gravity.",
+      "zhHant": "CX-16 龍王閃擊BK 1-50I 異色版中收錄。\\n採用偏重心設計，提升擊飛性能。",
+      "ja": "CX-16 バハムートブリッツBK 1-50I スペシャルVer.に収録。\\n重心を偏らせることで弾き性能を向上させた設計。"
+    }
+  },
+  {
+    "id": "OV-PRD-096146-01",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-17-01",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-01 P",
+      "enDisplay": "CX-17-01 CX-17-01 P",
+      "zhHk": "CX-17-01 P",
+      "zhHant": "CX-17-01 P",
+      "ja": "CX-17-01 P"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 7,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-01 UNICORNDELTAPO 3-60GU.\\nThe design concentrates the weight in one area, allowing the centre of gravity of the BLADE to be adjusted.",
+      "zhHant": "CX-17-01 獨角極變PO 3-60GU中收錄。\\n將重量集中於單一位置，可調整戰刃的重心。",
+      "ja": "CX-17-01 ユニコーンデルタPO 3-60GUに収録。\\n1か所に重さが集中した形状で、ブレードの重心を調整できる。"
+    }
+  },
+  {
+    "id": "OV-PRD-096146-02",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-17-02",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-02 P",
+      "enDisplay": "CX-17-02 CX-17-02 P",
+      "zhHk": "CX-17-02 P",
+      "zhHant": "CX-17-02 P",
+      "ja": "CX-17-02 P"
+    },
+    "stats": {
+      "attack": 8,
+      "defense": 7,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-02 UNICORNDELTAPO 1-80GR.\\nThe design concentrates the weight in one area, allowing the centre of gravity of the BLADE to be adjusted.",
+      "zhHant": "CX-17-02 獨角極變PO 1-80GR中收錄。\\n將重量集中於單一位置，可調整戰刃的重心。",
+      "ja": "CX-17-02 ユニコーンデルタPO 1-80GRに収録。\\n1か所に重さが集中した形状で、ブレードの重心を調整できる。"
+    }
+  },
+  {
+    "id": "OV-PRD-096177-01",
+    "category": "overBlade",
+    "series": "CX",
+    "setID": "CX-18-01",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-01 O",
+      "enDisplay": "CX-18-01 CX-18-01 O",
+      "zhHk": "CX-18-01 O",
+      "zhHant": "CX-18-01 O",
+      "ja": "CX-18-01 O"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  }
+]

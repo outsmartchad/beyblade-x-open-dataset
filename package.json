@@ -1,0 +1,15 @@
+{
+  "name": "beyblade-x-open-dataset",
+  "version": "2026.12.14",
+  "private": true,
+  "type": "module",
+  "description": "Open, schema-validated Beyblade X (BX / UX / CX) releases and parts dataset in English, Cantonese, Traditional Chinese, Simplified Chinese, and Japanese.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "stats": "node scripts/stats.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "CC0-1.0 AND MIT"
+}

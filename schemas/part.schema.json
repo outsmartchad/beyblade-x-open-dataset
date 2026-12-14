@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/outsmartchad/beyblade-x-open-dataset/schemas/part.schema.json",
+  "title": "Beyblade X Part",
+  "type": "object",
+  "required": ["id", "category", "series", "names", "stats"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": ["blade", "ratchet", "bit", "lockChip", "mainBlade", "assistBlade", "metalBlade", "overBlade"]
+    },
+    "series": { "type": "string", "enum": ["BX", "UX", "CX"] },
+    "setID": { "type": "string", "minLength": 1 },
+    "type": { "type": "string", "enum": ["attack", "defense", "stamina", "balance"] },
+    "releaseDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "rotation": { "type": "string", "enum": ["right", "left", "dual", "both-right-origin", "both-left-origin"] },
+    "heightMm": { "type": "number", "minimum": 0 },
+    "weightGrams": { "type": "number", "minimum": 0 },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "names": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "enDisplay": { "type": "string", "minLength": 1 },
+        "zhHk": { "type": "string", "minLength": 1 },
+        "zhHant": { "type": "string", "minLength": 1 },
+        "zhHans": { "type": "string", "minLength": 1 },
+        "ja": { "type": "string", "minLength": 1 }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "required": ["attack", "defense", "stamina", "burst", "dash"],
+      "additionalProperties": false,
+      "properties": {
+        "attack": { "type": "number", "minimum": 0 },
+        "defense": { "type": "number", "minimum": 0 },
+        "stamina": { "type": "number", "minimum": 0 },
+        "burst": { "type": "number", "minimum": 0 },
+        "dash": { "type": "number", "minimum": 0 }
+      }
+    },
+    "descriptions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "zhHant": { "type": "string", "minLength": 1 },
+        "ja": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

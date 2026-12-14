@@ -1,0 +1,635 @@
+[
+  {
+    "id": "ME-PRD-990012-00",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "BXG-64",
+    "type": "attack",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "Blitz",
+      "enDisplay": "BXG-64 Blitz",
+      "zhHk": "BXG-64 閃擊 金屬塗層:黑",
+      "zhHant": "BXG-64 閃擊 金屬塗層:闇黑",
+      "zhHans": "BXG-64 閃擊 金屬塗層:黑",
+      "ja": "BXG-64 ブリッツ メタルコート:ブラック"
+    },
+    "stats": {
+      "attack": 30,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-64 Blitz Bahamut BK 1-50I Metallic Coat: Black. A heavyweight five-BLADE design offering superior striking performance. Combined with a large BLADE featuring an offset centre of gravity, it enhances heavy-hitting capabilities. Metal is painted and performance is improved.",
+      "zhHant": "BXG-64 龍王閃擊 BK1-50I 金屬塗層:闇黑中收錄。 擊飛性能高的重量級 5 片刃設計。搭配重心偏移的大型刃，進一步提升重擊性能。金屬塗層提升性能。",
+      "ja": "BXG-64 バハムートブリッツBK 1-50I メタルコート:ブラックに収録。 弾き性能の高い重量級の5枚刃設計。重心を偏らせた大型刃を併せ持つことで重撃性能を高めた。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "ME-PRD-077596-01",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-20-01",
+    "releaseDate": "2026-11-21",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Force",
+      "enDisplay": "CX-20-01 Force",
+      "zhHk": "CX-20-01 神威 金屬塗層:紅",
+      "zhHant": "CX-20-01 神威 金屬塗層:火紅",
+      "zhHans": "CX-20-01 神威 金屬塗層:紅",
+      "ja": "CX-20-01 フォース メタルコート:レッド"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-20-01 Customize Set C. Three attack blades and three smooth defense blades, finished with a metal coat.",
+      "zhHant": "CX-20-01 豪華改造組 C 中收錄。 配備攻擊刃與平滑防禦刃各 3 片，並施以金屬塗層的設計。",
+      "ja": "CX-20-01 カスタマイズセットCに収録。 アタック刃となめらかなディフェンス刃を3つずつ装備し、メタルコートを施した設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-080640-01",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "BXG-70",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "weightGrams": 27,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "RAGE",
+      "enDisplay": "BXG-70 RAGE",
+      "zhHk": "BXG-70 狂怒",
+      "zhHant": "BXG-70 狂怒",
+      "zhHans": "BXG-70 狂怒",
+      "ja": "BXG-70 レイジ"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 10,
+      "stamina": 20,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nA streamlined, smooth BLADE designed to deflect an opponent's attack and minimise rotational loss.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n流線型光滑戰刃可化解對手攻擊，抑制迴轉損耗。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\n流線形の滑らかな刃で相手の攻撃をいなし、回転ロスを抑える設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-700700-01",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "BXG-70",
+    "type": "stamina",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "RAGE",
+      "enDisplay": "BXG-70 RAGE",
+      "zhHk": "BXG-70 狂怒",
+      "zhHant": "BXG-70 狂怒",
+      "zhHans": "BXG-70 狂怒",
+      "ja": "BXG-70 レイジ"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 10,
+      "stamina": 20,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nA streamlined, smooth BLADE designed to deflect an opponent's attack and minimise rotational loss.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n流線型光滑戰刃可化解對手攻擊，抑制迴轉損耗。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\n流線形の滑らかな刃で相手の攻撃をいなし、回転ロスを抑える設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-080626-01",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-19-01",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TREAD",
+      "enDisplay": "CX-19-01 TREAD",
+      "zhHk": "CX-19-01 碾壓",
+      "zhHant": "CX-19-01 碾壓",
+      "zhHans": "CX-19-01 碾壓",
+      "ja": "CX-19-01 トレッド"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-01 CROCOTREADTQ 5-50GN.\nA 7-blade design with continuous fine grooves that receives every attack with rapid hits.",
+      "zhHant": "CX-19-01 鱷魚碾壓TQ 5-50GN中收錄。\n帶有連續細溝的7枚刃，以連擊承接所有攻擊的設計。",
+      "ja": "CX-19-01 クロコトレッドTQ 5-50GNに収録。\n連続した細かい溝を持つ7枚刃で、あらゆる攻撃を連打で受け切る設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-080626-02",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-19-02",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TREAD",
+      "enDisplay": "CX-19-02 TREAD",
+      "zhHk": "CX-19-02 碾壓",
+      "zhHant": "CX-19-02 碾壓",
+      "zhHans": "CX-19-02 碾壓",
+      "ja": "CX-19-02 トレッド"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-02 CROCOTREADTQ 5-50GN.\nA 7-blade design with continuous fine grooves that receives every attack with rapid hits.",
+      "zhHant": "CX-19-02 鱷魚碾壓TQ 5-50GN中收錄。\n帶有連續細溝的7枚刃，以連擊承接所有攻擊的設計。",
+      "ja": "CX-19-02 クロコトレッドTQ 5-50GNに収録。\n連続した細かい溝を持つ7枚刃で、あらゆる攻撃を連打で受け切る設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-080626-03",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-19-03",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TREAD",
+      "enDisplay": "CX-19-03 TREAD",
+      "zhHk": "CX-19-03 碾壓",
+      "zhHant": "CX-19-03 碾壓",
+      "zhHans": "CX-19-03 碾壓",
+      "ja": "CX-19-03 トレッド"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-03 CROCOTREADTQ 5-50GN.\nA 7-blade design with continuous fine grooves that receives every attack with rapid hits.",
+      "zhHant": "CX-19-03 鱷魚碾壓TQ 5-50GN中收錄。\n帶有連續細溝的7枚刃，以連擊承接所有攻擊的設計。",
+      "ja": "CX-19-03 クロコトレッドTQ 5-50GNに収録。\n連続した細かい溝を持つ7枚刃で、あらゆる攻撃を連打で受け切る設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-096177-02",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-18-02",
+    "releaseDate": "2026-06-13",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-02 Whip",
+      "enDisplay": "CX-18-02 CX-18-02 Whip",
+      "zhHk": "CX-18-02 鞭擊",
+      "zhHant": "CX-18-02 鞭擊",
+      "ja": "CX-18-02 ウィップ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "ME-PRD-096177-03",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-18-03",
+    "releaseDate": "2026-06-13",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-03 Whip",
+      "enDisplay": "CX-18-03 CX-18-03 Whip",
+      "zhHk": "CX-18-03 鞭擊",
+      "zhHant": "CX-18-03 鞭擊",
+      "ja": "CX-18-03 ウィップ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "ME-EVE-088899-00",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "BXH-22",
+    "type": "stamina",
+    "releaseDate": "2026-06-06",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "RAGE",
+      "enDisplay": "BXH-22 RAGE",
+      "zhHk": "BXH-22 狂怒 金屬塗層:金色",
+      "zhHant": "BXH-22 狂怒 金屬塗層:燦金",
+      "zhHans": "BXH-22 狂怒 金屬塗層:燦金",
+      "ja": "BXH-22 レイジ メタルコート:ゴールド"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 25,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "ME-PRD-096146-01R",
+    "category": "metalBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "DELTA",
+      "enDisplay": "DELTA",
+      "zhHk": "CX-17 三極",
+      "zhHant": "CX-17 極變",
+      "zhHans": "CX-17 極變",
+      "ja": "CX-17 デルタ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "ME-PRD-096146-01RR",
+    "category": "metalBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "DELTA",
+      "enDisplay": "DELTA",
+      "zhHk": "CX-17 三極",
+      "zhHant": "CX-17 極變",
+      "zhHans": "CX-17 極變",
+      "ja": "CX-17 デルタ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "ME-PRD-096146-02R",
+    "category": "metalBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "DELTA",
+      "enDisplay": "DELTA",
+      "zhHk": "CX-17 三極",
+      "zhHant": "CX-17 極變",
+      "zhHans": "CX-17 極變",
+      "ja": "CX-17 デルタ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "ME-PRD-096146-02RR",
+    "category": "metalBlade",
+    "series": "CX",
+    "type": "balance",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "DELTA",
+      "enDisplay": "DELTA",
+      "zhHk": "CX-17 三極",
+      "zhHant": "CX-17 極變",
+      "zhHans": "CX-17 極變",
+      "ja": "CX-17 デルタ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "ME-PRD-072447-00",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "BXC-19",
+    "type": "attack",
+    "releaseDate": "2026-04-15",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "BLITZ",
+      "enDisplay": "BXC-19 BLITZ",
+      "zhHk": "BXC-19 閃擊 金屬塗層:黃色",
+      "zhHant": "BXC-19 閃擊 金屬塗層:黃",
+      "zhHans": "BXC-19 閃擊 金屬塗層:黃色",
+      "ja": "BXC-19 ブリッツ メタルコート:イエロー"
+    },
+    "stats": {
+      "attack": 30,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。\n弾き性能の高い重量級の5枚刃設計。重心を偏らせた大型刃を併せ持つことで重撃性能を高めた。メタルが塗装され性能がアップしている。",
+      "zhHant": "BXC-19 龍王閃擊BK 1-50I 金屬塗層:黃中收錄。\n擊飛性能高的重量級5片刃設計。搭配重心偏移的大型刃，進一步提升重擊性能。金屬塗層提升性能。",
+      "ja": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。\n弾き性能の高い重量級の5枚刃設計。重心を偏らせた大型刃を併せ持つことで重撃性能を高めた。メタルが塗装され性能がアップしている。"
+    }
+  },
+  {
+    "id": "ME-PRD-097259-00",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-13",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-13 BLITZ",
+      "enDisplay": "CX-13 CX-13 BLITZ",
+      "zhHk": "CX-13 閃擊",
+      "zhHant": "CX-13 閃擊",
+      "ja": "CX-13 ブリッツ"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 10,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-13 BAHAMUTBLITZBK 1-50I.\\nA heavyweight five-BLADE design offering superior striking performance. Combined with a large BLADE featuring an offset centre of gravity, it enhances heavy-hitting capabilities.",
+      "zhHant": "CX-13 龍王閃擊BK 1-50I中收錄。\\n搭載高擊飛性能的重量級五枚戰刃設計，並結合偏重心大型戰刃以強化重擊性能。",
+      "ja": "CX-13 バハムートブリッツBK 1-50Iに収録。\\n弾き性能の高い重量級の5枚刃設計。重心を偏らせた大型刃を併せ持つことで重撃性能を高めた。"
+    }
+  },
+  {
+    "id": "ME-PRD-097266-00",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-14",
+    "type": "defense",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-14 FORTRESS",
+      "enDisplay": "CX-14 CX-14 FORTRESS",
+      "zhHk": "CX-14 堡壘",
+      "zhHant": "CX-14 堡壘",
+      "ja": "CX-14 フォートレス"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 20,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-14 KNIGHTFORTRESSGV 8-70UN.\\nThe design employs a shape with varying elevations to disperse the opponent's attacks, generating counter-strikes through the three-dimensional BLADE form.",
+      "zhHant": "CX-14騎士堡壘GV 8-70UN中收錄。\\n高低差的形狀可分散對手的攻擊，並透過立體的戰刃產生反擊效果。",
+      "ja": "CX-14 ナイトフォートレスGV 8-70UNに収録。\\n高低差のある形状が相手の攻撃を分散し、立体的な形状の刃によるカウンターを生み出す設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-097273-00",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-15",
+    "type": "stamina",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-15 RAGE",
+      "enDisplay": "CX-15 CX-15 RAGE",
+      "zhHk": "CX-15 狂怒",
+      "zhHant": "CX-15 狂怒",
+      "ja": "CX-15 レイジ"
+    },
+    "stats": {
+      "attack": 10,
+      "defense": 10,
+      "stamina": 20,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-15 RAGNARAGEFE 4-55Y.\\nA streamlined, smooth BLADE designed to deflect an opponent's attack and minimise rotational loss.",
+      "zhHant": "CX-15 邪神狂怒FE 4-55Y中收錄。\\n流線型光滑戰刃可化解對手攻擊，抑制迴轉損耗。",
+      "ja": "CX-15 ラグナレイジFE 4-55Yに収録。\\n流線形の滑らかな刃で相手の攻撃をいなし、回転ロスを抑える設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-097280-00",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-16",
+    "type": "attack",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-16 BLITZ",
+      "enDisplay": "CX-16 CX-16 BLITZ",
+      "zhHk": "CX-16 閃擊",
+      "zhHant": "CX-16 閃擊",
+      "ja": "CX-16 ブリッツ"
+    },
+    "stats": {
+      "attack": 25,
+      "defense": 10,
+      "stamina": 5,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-16 BAHAMUTBLITZBK 1-50I Special Ver.\\nA heavyweight five-BLADE design offering superior striking performance. Combined with a large BLADE featuring an offset centre of gravity, it enhances heavy-hitting capabilities.",
+      "zhHant": "CX-16 龍王閃擊BK 1-50I 異色版中收錄。\\n搭載高擊飛性能的重量級五枚戰刃設計，並結合偏重心大型戰刃以強化重擊性能。",
+      "ja": "CX-16 バハムートブリッツBK 1-50I スペシャルVer.に収録。\\n弾き性能の高い重量級の5枚刃設計。重心を偏らせた大型刃を併せ持つことで重撃性能を高めた。"
+    }
+  },
+  {
+    "id": "ME-PRD-096146-01",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-17-01",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-01 DELTA",
+      "enDisplay": "CX-17-01 CX-17-01 DELTA",
+      "zhHk": "CX-17-01 三極",
+      "zhHant": "CX-17-01 極變",
+      "ja": "CX-17-01 デルタ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-01 UNICORNDELTAPO 3-60GU.\\nA dual-BLADE design featuring two BLADES of different shapes on the left and right, combining an offensive BLADE with a defensive one.",
+      "zhHant": "CX-17-01 獨角極變PO 3-60GU中收錄。\\n結合攻擊型戰刃與防禦型戰刃，左右形狀不同的兩枚刃設計。",
+      "ja": "CX-17-01 ユニコーンデルタPO 3-60GUに収録。\\n攻撃的な刃と防御的な刃を併せ持つ、左右で形状の異なる2枚刃設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-096146-02",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-17-02",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-02 DELTA",
+      "enDisplay": "CX-17-02 CX-17-02 DELTA",
+      "zhHk": "CX-17-02 三極",
+      "zhHant": "CX-17-02 極變",
+      "ja": "CX-17-02 デルタ"
+    },
+    "stats": {
+      "attack": 15,
+      "defense": 15,
+      "stamina": 10,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-02 UNICORNDELTAPO 1-80GR.\\nA dual-BLADE design featuring two BLADES of different shapes on the left and right, combining an offensive BLADE with a defensive one.",
+      "zhHant": "CX-17-02 獨角極變PO 1-80GR中收錄。\\n結合攻擊型戰刃與防禦型戰刃，左右形狀不同的兩枚刃設計。",
+      "ja": "CX-17-02 ユニコーンデルタPO 1-80GRに収録。\\n攻撃的な刃と防御的な刃を併せ持つ、左右で形状の異なる2枚刃設計。"
+    }
+  },
+  {
+    "id": "ME-PRD-096177-01",
+    "category": "metalBlade",
+    "series": "CX",
+    "setID": "CX-18-01",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-01 Whip",
+      "enDisplay": "CX-18-01 CX-18-01 Whip",
+      "zhHk": "CX-18-01 鞭擊",
+      "zhHant": "CX-18-01 鞭擊",
+      "ja": "CX-18-01 ウィップ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  }
+]

@@ -1,0 +1,2506 @@
+[
+  {
+    "id": "LC-PRD-085683-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-57-01",
+    "releaseDate": "2029-08-29",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "Eva",
+      "enDisplay": "BXG-57-01 Eva",
+      "zhHk": "BXG-57-01 福音戰士",
+      "zhHant": "BXG-57-01 福音戰士",
+      "zhHans": "BXG-57-01 福音戰士",
+      "ja": "BXG-57-01 エヴァ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-085683-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-57-02",
+    "releaseDate": "2029-08-29",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "Eva",
+      "enDisplay": "BXG-57-02 Eva",
+      "zhHk": "BXG-57-02 福音戰士",
+      "zhHant": "BXG-57-02 福音戰士",
+      "zhHans": "BXG-57-02 福音戰士",
+      "ja": "BXG-57-02 エヴァ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-085683-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-57-03",
+    "releaseDate": "2029-08-29",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "Eva",
+      "enDisplay": "BXG-57-03 Eva",
+      "zhHk": "BXG-57-03 福音戰士",
+      "zhHant": "BXG-57-03 福音戰士",
+      "zhHans": "BXG-57-03 福音戰士",
+      "ja": "BXG-57-03 エヴァ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-077602-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BX-55-03",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Leon",
+      "enDisplay": "BX-55-03 Leon",
+      "zhHk": "BX-55-03 獅王",
+      "zhHant": "BX-55-03 雄獅",
+      "zhHans": "BX-55-03 獅王",
+      "ja": "BX-55-03 レオン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-55-03 Fang Leon T 9-65HT. Lock component for the Leon model securing the CX BLADE.",
+      "zhHant": "BX-55-03 雄獅獠牙 T9-65HT 中收錄。 用於固定 CX 戰刃的雄獅鎖定紋章。",
+      "ja": "BX-55-03 レオンファングT9-65HTに収録。 CXのブレードを固定するレオンモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-077602-04",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BX-55-04",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Fox",
+      "enDisplay": "BX-55-04 Fox",
+      "zhHk": "BX-55-04 妖狐",
+      "zhHant": "BX-55-04 極狐",
+      "zhHans": "BX-55-04 妖狐",
+      "ja": "BX-55-04 フォックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-55-04 Fox Blast R 6-70A. Fox model's locking parts secure CX's BLADES.",
+      "zhHant": "BX-55-04 極狐爆擊 R6-70A 中收錄。 能夠鎖定 CX 鋼鐵戰刃的鎖定紋章。",
+      "ja": "BX-55-04 フォックスブラストR6-70Aに収録。 CXのブレードを固定するフォックスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-990012-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-64",
+    "releaseDate": "2026-12-26",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "Bahamut",
+      "enDisplay": "BXG-64 Bahamut",
+      "zhHk": "BXG-64 龍王",
+      "zhHant": "BXG-64 龍王",
+      "zhHans": "BXG-64 龍王",
+      "ja": "BXG-64 バハムート"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-64 Blitz Bahamut BK 1-50I Metallic Coat: Black. Bahamut model locking parts for securing the CX BLADES.",
+      "zhHant": "BXG-64 龍王閃擊 BK1-50I 金屬塗層:闇黑中收錄。 用於固定 CX 鋼鐵戰刃的龍王款式鎖鏈零件。",
+      "ja": "BXG-64 バハムートブリッツBK 1-50I メタルコート:ブラックに収録。 CXのブレードを固定するバハムートモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-077596-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-20-01",
+    "releaseDate": "2026-11-21",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Phoenix",
+      "enDisplay": "CX-20-01 Phoenix",
+      "zhHk": "CX-20-01 鳳凰",
+      "zhHant": "CX-20-01 鳳凰",
+      "zhHans": "CX-20-01 鳳凰",
+      "ja": "CX-20-01 フェニックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-20-01 Customize Set C. A Phoenix-model LOCK CHIP that secures the CX BLADE.",
+      "zhHant": "CX-20-01 豪華改造組 C 中收錄。 用來固定 CX 戰刃的鳳凰鎖定紋章。",
+      "ja": "CX-20-01 カスタマイズセットCに収録。 CXのブレードを固定するフェニックスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-056102-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-65",
+    "releaseDate": "2026-11-05",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "ValkyrieGunmetalVer.",
+      "enDisplay": "BXG-65 ValkyrieGunmetalVer.",
+      "zhHk": "BXG-65 戰神 槍灰版",
+      "zhHant": "BXG-65 戰神 槍灰版",
+      "zhHans": "BXG-65 戰神 槍灰版",
+      "ja": "BXG-65 ワルキューレ ガンメタVer."
+    },
+    "stats": {
+      "attack": 4,
+      "defense": 4,
+      "stamina": 2,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-65 Valkyrie Volt S 4-70V Gunmetal Ver. Valkyrie model locking parts to secure CX BLADES. LOCK TIP with increased weight due to metal parts.",
+      "zhHant": "BXG-65 戰神伏特 S4-70V 槍灰版中收錄。 用於固定 CX 戰刃的戰神鎖定紋章。採用金屬材質使重量增加。",
+      "ja": "BXG-65 ワルキューレボルトS4-70V ガンメタVer.に収録。 CXのブレードを固定するワルキューレモデルのロックパーツ。メタルパーツにより重量が増加したロックチップ。"
+    }
+  },
+  {
+    "id": "LC-PRD-056225-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXC-21",
+    "releaseDate": "2026-10-15",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Kid",
+      "enDisplay": "BXC-21 Kid",
+      "zhHk": "BXC-21 基德",
+      "zhHant": "BXC-21 基德",
+      "zhHans": "BXC-21 基德",
+      "ja": "BXC-21 キッド"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXC-21 Kid Hunt K 4-70TK Metallic Coat: White.",
+      "zhHant": "BXC-21 基德狩獵 K4-70TK 金屬塗層:白中收錄。",
+      "ja": "BXC-21 キッドハントK 4-70TK メタルコート:ホワイトに収録。 CXのブレードを固定するキッドモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-080640-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-70",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TIGA",
+      "enDisplay": "BXG-70 TIGA",
+      "zhHk": "BXG-70-01 迪加",
+      "zhHant": "BXG-70-01 迪卡",
+      "zhHans": "BXG-70-01 迪加",
+      "ja": "BXG-70-01 ティガ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nA lock part of the TIGA model that secures the CX BLADE.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n固定CX戰刃的迪卡造型鎖定零件。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\nCXのブレードを固定するティガモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-700700-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-70",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TIGA",
+      "enDisplay": "BXG-70 TIGA",
+      "zhHk": "BXG-70-01 迪加",
+      "zhHant": "BXG-70-01 迪卡",
+      "zhHans": "BXG-70-01 迪加",
+      "ja": "BXG-70-01 ティガ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nA lock part of the TIGA model that secures the CX BLADE.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n固定CX戰刃的迪卡造型鎖定零件。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\nCXのブレードを固定するティガモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-700700-11",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-70",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TIGA",
+      "enDisplay": "BXG-70 TIGA",
+      "zhHk": "BXG-70-11 迪加",
+      "zhHant": "BXG-70-11 迪卡",
+      "zhHans": "BXG-70-11 迪加",
+      "ja": "BXG-70-11 ティガ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nA lock part of the TIGA model that secures the CX BLADE.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n固定CX戰刃的迪卡造型鎖定零件。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\nCXのブレードを固定するティガモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-080640-11",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-70-11",
+    "releaseDate": "2026-09-12",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "TIGA",
+      "enDisplay": "BXG-70-11 TIGA",
+      "zhHk": "BXG-70-11 迪加",
+      "zhHant": "BXG-70-11 迪卡",
+      "zhHans": "BXG-70-11 迪加",
+      "ja": "BXG-70-11 ティガ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-70 TIGARAGE FT3-60T.\nA lock part of the TIGA model that secures the CX BLADE.",
+      "zhHant": "BXG-70 迪卡狂怒 FT3-60T中收錄。\n固定CX戰刃的迪卡造型鎖定零件。",
+      "ja": "BXG-70 ティガレイジFT 3-60Tに収録。\nCXのブレードを固定するティガモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-080626-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-19-01",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CROCO",
+      "enDisplay": "CX-19-01 CROCO",
+      "zhHk": "CX-19-01 鱷魚",
+      "zhHant": "CX-19-01 鱷魚",
+      "zhHans": "CX-19-01 鱷魚",
+      "ja": "CX-19-01 クロコ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-01 CROCOTREADTQ 5-50GN.\nA Croco-model lock part that secures the CX BLADE.",
+      "zhHant": "CX-19-01 鱷魚碾壓TQ 5-50GN中收錄。\n用於固定CX戰刃的鱷魚鎖定紋章。",
+      "ja": "CX-19-01 クロコトレッドTQ 5-50GNに収録。\nCXのブレードを固定するクロコモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-080626-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-19-02",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CROCO",
+      "enDisplay": "CX-19-02 CROCO",
+      "zhHk": "CX-19-02 鱷魚",
+      "zhHant": "CX-19-02 鱷魚",
+      "zhHans": "CX-19-02 鱷魚",
+      "ja": "CX-19-02 クロコ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-02 CROCOTREADTQ 5-50GN.\nA Croco-model lock part that secures the CX BLADE.",
+      "zhHant": "CX-19-02 鱷魚碾壓TQ 5-50GN中收錄。\n用於固定CX戰刃的鱷魚鎖定紋章。",
+      "ja": "CX-19-02 クロコトレッドTQ 5-50GNに収録。\nCXのブレードを固定するクロコモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-080626-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-19-03",
+    "releaseDate": "2026-09-12",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CROCO",
+      "enDisplay": "CX-19-03 CROCO",
+      "zhHk": "CX-19-03 鱷魚",
+      "zhHant": "CX-19-03 鱷魚",
+      "zhHans": "CX-19-03 鱷魚",
+      "ja": "CX-19-03 クロコ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-19-03 CROCOTREADTQ 5-50GN.\nA Croco-model lock part that secures the CX BLADE.",
+      "zhHant": "CX-19-03 鱷魚碾壓TQ 5-50GN中收錄。\n用於固定CX戰刃的鱷魚鎖定紋章。",
+      "ja": "CX-19-03 クロコトレッドTQ 5-50GNに収録。\nCXのブレードを固定するクロコモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-100003-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-00-01",
+    "releaseDate": "2026-07-31",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BXH-00-01 Drake",
+      "enDisplay": "BXH-00-01 BXH-00-01 Drake",
+      "zhHk": "BXH-00-01 魔龍",
+      "zhHant": "BXH-00-01 龍神",
+      "zhHans": "BXH-00-01 龍神",
+      "ja": "BXH-00-01 ドレイク"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-100001-04",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BX-50-04",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BX-50-04 CERBERUS",
+      "enDisplay": "BX-50-04 BX-50-04 CERBERUS",
+      "zhHk": "BX-50-04 地獄犬",
+      "zhHant": "BX-50-04 魔犬",
+      "zhHans": "BX-50-04 魔犬",
+      "ja": "BX-50-04 ケルベロス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-084174-05",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BX-50-05",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "WOLF",
+      "enDisplay": "BX-50-05 WOLF",
+      "zhHk": "BX-50-05 戰狼",
+      "zhHant": "BX-50-05 銀狼",
+      "zhHans": "BX-50-05 戰狼",
+      "ja": "BX-50-05 ウルフ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-50-05 WOLFFLAMED 9-65L.\nWolf model locking component for securing the CX BLADE.",
+      "zhHant": "BX-50-05 銀狼烈焰D 9-65L中收錄。\n用於固定CX戰刃的銀狼鎖定紋章。",
+      "ja": "BX-50-05 ウルフフレイムD 9-65Lに収録。\nCXのブレードを固定するウルフモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-084174-06",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BX-50-06",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CERBERUS",
+      "enDisplay": "BX-50-06 CERBERUS",
+      "zhHk": "BX-50-06 地獄犬",
+      "zhHant": "BX-50-06 魔犬",
+      "zhHans": "BX-50-06 地獄犬",
+      "ja": "BX-50-06 ケルベロス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BX-50-06 CERBERUSREAPERB 0-80WB.\nCerberus model locking parts to fix CX BLADES.",
+      "zhHant": "BX-50-06 魔犬獵魂B 0-80WB中收錄。\n能夠鎖定 CX 鋼鐵戰刃的魔犬鎖定紋章。",
+      "ja": "BX-50-06 ケルベロスリーパーB 0-80WBに収録。\nCXのブレードを固定するケルベロスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-100001-06",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BX-50-06",
+    "releaseDate": "2026-07-11",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BX-50-06 WOLF",
+      "enDisplay": "BX-50-06 BX-50-06 WOLF",
+      "zhHk": "BX-50-06 戰狼",
+      "zhHant": "BX-50-06 銀狼",
+      "zhHans": "BX-50-06 銀狼",
+      "ja": "BX-50-06 ウルフ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-077305-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-79",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "HORNET",
+      "enDisplay": "BXG-79 HORNET",
+      "zhHk": "BXG-79 黃蜂",
+      "zhHant": "BXG-79 黃蜂",
+      "zhHans": "BXG-79 黃蜂",
+      "ja": "BXG-79 ホーネット"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-79 HORNETFORTR 7-60T Metallic Coat: Yellow.\nA locking part for the Hornet model used to secure the CX BLADES.",
+      "zhHant": "BXG-79 黃蜂要塞R 7-60T 金屬塗層:黃中收錄。\n用於固定CX戰刃的黃蜂鎖定紋章。",
+      "ja": "BXG-79 ホーネットフォートR 7-60T メタルコート:イエローに収録。\nCXのブレードを固定するホーネットモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-077336-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-80",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "KRAKEN",
+      "enDisplay": "BXG-80 KRAKEN",
+      "zhHk": "BXG-80 海怪",
+      "zhHant": "BXG-80 海怪",
+      "zhHans": "BXG-80 海怪",
+      "ja": "BXG-80 クラーケン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-80 KRAKENWRIGGLES 3-70O Metallic Coat: Blue.\nA locking part for the Kraken model used to secure the CX BLADES.",
+      "zhHant": "BXG-80 海怪扭擺S 3-70O 金屬塗層:藍中收錄。\n用於固定CX戰刃的海怪鎖定紋章。",
+      "ja": "BXG-80 クラーケンリグルS 3-70O メタルコート:ブルーに収録。\nCXのブレードを固定するクラーケンモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-077367-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-81",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "BUCKS",
+      "enDisplay": "BXG-81 BUCKS",
+      "zhHk": "BXG-81 公鹿",
+      "zhHant": "BXG-81 雄鹿",
+      "zhHans": "BXG-81 公鹿",
+      "ja": "BXG-81 バックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-81 BUCKSANTLERSB 2-60D Metallic Coat: Orange.\nA locking part for the Back model used to secure the CX BLADE.",
+      "zhHant": "BXG-81 雄鹿戰角B 2-60D 金屬塗層:橘中收錄。\n用於固定CX戰刃的雄鹿鎖定紋章。",
+      "ja": "BXG-81 バックスアントラーズB 2-60D メタルコート:オレンジに収録。\nCXのブレードを固定するバックスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-077398-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-23",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "DRAKE",
+      "enDisplay": "BXH-23 DRAKE",
+      "zhHk": "BXH-23 魔龍",
+      "zhHant": "BXH-23 龍神",
+      "zhHans": "BXH-23 魔龍",
+      "ja": "BXH-23 ドレイク"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-23 DRAKEBRAVEG 4-70I Metallic Coat: Blue.\nA Drake model locking part for securing the CX BLADE.",
+      "zhHant": "BXH-23 龍神勇氣G 4-70I 金屬塗層:水藍中收錄。\n用於固定CX戰刃的龍神鎖定紋章。",
+      "ja": "BXH-23 ドレイクブレイブG 4-70I メタルコート:ブルーに収録。\nCXのブレードを固定するドレイクモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-089148-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-23",
+    "releaseDate": "2026-07-09",
+    "rotation": "right",
+    "weightGrams": 2,
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "DRAKE",
+      "enDisplay": "BXH-23 DRAKE",
+      "zhHk": "BXH-23 魔龍",
+      "zhHant": "BXH-23 龍神",
+      "zhHans": "BXH-23 魔龍",
+      "ja": "BXH-23 ドレイク"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-23 DRAKEBRAVEG 4-70I Metallic Coat: Blue.\nA Drake model locking part for securing the CX BLADE.",
+      "zhHant": "BXH-23 龍神勇氣G 4-70I 金屬塗層:水藍中收錄。\n用於固定CX戰刃的龍神鎖定紋章。",
+      "ja": "BXH-23 ドレイクブレイブG 4-70I メタルコート:ブルーに収録。\nCXのブレードを固定するドレイクモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-096177-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-18-02",
+    "releaseDate": "2026-06-13",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-02 Brachio",
+      "enDisplay": "CX-18-02 CX-18-02 Brachio",
+      "zhHk": "CX-18-02 腕龍",
+      "zhHant": "CX-18-02 腕龍",
+      "ja": "CX-18-02 ブラキオ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-096177-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-18-03",
+    "releaseDate": "2026-06-13",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-03 Brachio",
+      "enDisplay": "CX-18-03 CX-18-03 Brachio",
+      "zhHk": "CX-18-03 腕龍",
+      "zhHant": "CX-18-03 腕龍",
+      "ja": "CX-18-03 ブラキオ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-EVE-088899-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-22",
+    "releaseDate": "2026-06-06",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "RAGNA",
+      "enDisplay": "BXH-22 RAGNA",
+      "zhHk": "BXH-22 邪神",
+      "zhHant": "BXH-22 邪神",
+      "zhHans": "BXH-22 邪神",
+      "ja": "BXH-22 ラグナ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-080572-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-51",
+    "releaseDate": "2026-05-30",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "DRAN",
+      "enDisplay": "BXG-51 DRAN",
+      "zhHk": "BXG-51 翔龍",
+      "zhHant": "BXG-51 蒼龍",
+      "zhHans": "BXG-51 翔龍",
+      "ja": "BXG-51 ドラン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-51 DRANBRAVE S6-60V Metallic Coat: Black.\nDran model's locks the CX BLADE.",
+      "zhHant": "BXG-51 蒼龍勇氣 S6-60V 金屬塗層:黑色中收錄。\n能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "BXG-51 ドランブレイブ S6-60V メタルコート:ブラックに収録。\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-096146-01R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "UNICORN",
+      "enDisplay": "UNICORN",
+      "zhHk": "CX-17 獨角",
+      "zhHant": "CX-17 獨角",
+      "zhHans": "CX-17 獨角",
+      "ja": "CX-17 ユニコーン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-096146-01RR",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "UNICORN",
+      "enDisplay": "UNICORN",
+      "zhHk": "CX-17 獨角",
+      "zhHant": "CX-17 獨角",
+      "zhHans": "CX-17 獨角",
+      "ja": "CX-17 ユニコーン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-096146-02R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "UNICORN",
+      "enDisplay": "UNICORN",
+      "zhHk": "CX-17 獨角",
+      "zhHant": "CX-17 獨角",
+      "zhHans": "CX-17 獨角",
+      "ja": "CX-17 ユニコーン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-096146-02RR",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2026-04-25",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "UNICORN",
+      "enDisplay": "UNICORN",
+      "zhHk": "CX-17 獨角",
+      "zhHant": "CX-17 獨角",
+      "zhHans": "CX-17 獨角",
+      "ja": "CX-17 ユニコーン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-072447-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXC-19",
+    "releaseDate": "2026-04-15",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "BAHAMUT",
+      "enDisplay": "BXC-19 BAHAMUT",
+      "zhHk": "BXC-19 龍王",
+      "zhHant": "BXC-19 龍王",
+      "zhHans": "BXC-19 龍王",
+      "ja": "BXC-19 バハムート"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。\nCXのブレードを固定するバハムートモデルのロックパーツ。",
+      "zhHant": "BXC-19 龍王閃擊BK 1-50I 金屬塗層:黃中收錄。\n用於固定 CX 鋼鐵戰刃的龍王款式鎖鏈零件。",
+      "ja": "BXC-19 バハムートブリッツBK 1-50I メタルコート:イエローに収録。\nCXのブレードを固定するバハムートモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-097167-04R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-12-27",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "SOL",
+      "enDisplay": "SOL",
+      "zhHk": "UX-18 天陽",
+      "zhHant": "UX-18 焰神",
+      "zhHans": "UX-18 焰神",
+      "ja": "UX-18 ソル"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-097167-03",
+    "category": "lockChip",
+    "series": "UX",
+    "setID": "UX-18-03",
+    "releaseDate": "2025-12-27",
+    "rotation": "right",
+    "tags": [
+      "UX"
+    ],
+    "names": {
+      "en": "UX-18-03 PEGASUS",
+      "enDisplay": "UX-18-03 PEGASUS",
+      "zhHk": "UX-18-03 天馬",
+      "zhHant": "UX-18-03 天馬",
+      "ja": "UX-18-03 ペガサス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in UX-18-03 PEGASUSBRUSHM 3-85W.\\nLocking parts for the Pegasus model that secure the BLADES of the CX.",
+      "zhHant": "UX-18-03 天馬九尾M 3-85W中收錄。\\n能夠鎖定CX 鋼鐵戰刃的天馬鎖定紋章。",
+      "ja": "UX-18-03 ペガサスブラッシュM 3-85Wに収録。\\nCXのブレードを固定するペガサスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-097167-04",
+    "category": "lockChip",
+    "series": "UX",
+    "setID": "UX-18-04",
+    "releaseDate": "2025-12-27",
+    "rotation": "right",
+    "tags": [
+      "UX"
+    ],
+    "names": {
+      "en": "UX-18-04 SOL",
+      "enDisplay": "UX-18-04 SOL",
+      "zhHk": "UX-18-04 天陽",
+      "zhHant": "UX-18-04 焰神",
+      "ja": "UX-18-04 ソル"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in UX-18-04 SOLBRAVEC 9-70TP.\\nSol model lock parts that secure the CX BLADES.",
+      "zhHant": "UX-18-04 焰神勇氣C 9-70TP中收錄。\\n用於固定CX刀刃的焰神鎖定紋章。",
+      "ja": "UX-18-04 ソルブレイブC 9-70TPに収録。\\nCXのブレードを固定するソルモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-994350-00R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-11-13",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "LEON",
+      "enDisplay": "LEON",
+      "zhHk": "CX-00 獅王",
+      "zhHant": "CX-00 雄獅",
+      "zhHans": "CX-00 雄獅",
+      "ja": "CX-00 レオン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-994350-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-38",
+    "releaseDate": "2025-11-13",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "LEON",
+      "enDisplay": "BXG-38 LEON",
+      "zhHk": "BXG-38 獅王",
+      "zhHant": "BXG-38 雄獅",
+      "zhHans": "BXG-38 獅王",
+      "ja": "BXG-38 レオン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-38 LEONFANGT 4-60A Red Ver.\nLock component for the Leon model securing the CX BLADE.",
+      "zhHant": "BXG-38 雄獅獠牙T 4-60A 火紅Ver.中收錄。\n用於固定CX戰刃的雄獅鎖定紋章。",
+      "ja": "BXG-38 レオンファングT 4-60A レッドVer.に収録。\nCXのブレードを固定するレオンモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-098775-01R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-11-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "EMPEROR",
+      "enDisplay": "EMPEROR",
+      "zhHk": "CX-11 帝皇",
+      "zhHant": "CX-11 帝王",
+      "zhHans": "CX-11 帝王",
+      "ja": "CX-11 エンペラー"
+    },
+    "stats": {
+      "attack": 2,
+      "defense": 2,
+      "stamina": 1,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-995678-00R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-09-27",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "SOL",
+      "enDisplay": "SOL",
+      "zhHk": "CX-09 天陽",
+      "zhHant": "CX-09 焰神",
+      "zhHans": "CX-09 焰神",
+      "ja": "CX-09 ソル"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-930907-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-43",
+    "releaseDate": "2025-08-09",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "WIZARD",
+      "enDisplay": "BXG-43 WIZARD",
+      "zhHk": "BXG-43 巫師",
+      "zhHant": "BXG-43 魔導",
+      "zhHans": "BXG-43 巫師",
+      "ja": "BXG-43 ウィザード"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-43 WIZARDARCR 4-55LO Metallic Coat: Black.\nWizard model lock parts that secure the CX BLADE.",
+      "zhHant": "BXG-43 魔導至尊R 4-55LO 金屬塗層:闇黑中收錄。\n能夠鎖定 CX 鋼鐵戰刃的魔導圖騰固定配件。",
+      "ja": "BXG-43 ウィザードアークR 4-55LO メタルコート:ブラックに収録。\nCXのブレードを固定するウィザードモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-982432-03",
+    "category": "lockChip",
+    "series": "UX",
+    "setID": "UX-15-03",
+    "releaseDate": "2025-08-09",
+    "rotation": "right",
+    "tags": [
+      "UX"
+    ],
+    "names": {
+      "en": "UX-15-03 HELLS",
+      "enDisplay": "UX-15-03 HELLS",
+      "zhHk": "UX-15-03 煉獄",
+      "zhHant": "UX-15-03 惡魔",
+      "ja": "UX-15-03 ヘルズ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in UX-15-03 HELLSBRAVEJ 3-60GF.\\nHells model's parts lock to secure the CX BLADES.",
+      "zhHant": "UX-15-03 惡魔勇氣J 3-60GF中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的惡魔紋章固定配件。",
+      "ja": "UX-15-03 ヘルズブレイブJ 3-60GFに収録。\\nCXのブレードを固定するヘルズモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-930495-00R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-08-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "PEGASUS",
+      "enDisplay": "PEGASUS",
+      "zhHk": "CX-00 天馬",
+      "zhHant": "CX-00 天馬",
+      "zhHans": "CX-00 天馬",
+      "ja": "CX-00 ペガサス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-930495-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-45",
+    "releaseDate": "2025-08-03",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "PEGASUS",
+      "enDisplay": "BXG-45 PEGASUS",
+      "zhHk": "BXG-45 天馬",
+      "zhHant": "BXG-45 天馬",
+      "zhHans": "BXG-45 天馬",
+      "ja": "BXG-45 ペガサス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXG-45 PEGASUSBLASTATr Metallic Coat: Red.\nLocking parts for the Pegasus model that secure the BLADES of the CX.",
+      "zhHant": "BXG-45 天馬爆擊ATr 金屬塗層:火紅中收錄。\n能夠鎖定CX 鋼鐵戰刃的天馬鎖定紋章。",
+      "ja": "BXG-45 ペガサスブラストATr メタルコート:レッドに収録。\nCXのブレードを固定するペガサスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956976-00R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-07-19",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "PEGASUS",
+      "enDisplay": "PEGASUS",
+      "zhHk": "CX-07 天馬",
+      "zhHant": "CX-07 天馬",
+      "zhHans": "CX-07 天馬",
+      "ja": "CX-07 ペガサス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-954316-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-14",
+    "releaseDate": "2025-07-17",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "VALKYRIE",
+      "enDisplay": "BXH-14 VALKYRIE",
+      "zhHk": "BXH-14 戰神",
+      "zhHant": "BXH-14 戰神",
+      "zhHans": "BXH-14 戰神",
+      "ja": "BXH-14 ワルキューレ"
+    },
+    "stats": {
+      "attack": 4,
+      "defense": 4,
+      "stamina": 2,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-14 VALKYRIEVOLTS 4-70V Metallic Coat: Gold.\nValkyrie model locking parts to secure CX BLADES. LOCK TIP with increased weight due to metal parts.",
+      "zhHant": "BXH-14 戰神伏特S 4-70V 金屬塗層:燦金中收錄。\n用於固定 CX 戰刃的戰神鎖定紋章。採用金屬材質使重量增加。",
+      "ja": "BXH-14 ワルキューレボルトS 4-70V メタルコート:ゴールドに収録。\nCXのブレードを固定するワルキューレモデルのロックパーツ。メタルパーツにより重量が増加したロックチップ。"
+    }
+  },
+  {
+    "id": "LC-PRD-993889-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXC-14",
+    "releaseDate": "2025-07-15",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "AssistBlade/J",
+      "enDisplay": "BXC-14 AssistBlade/J"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-993872-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXC-13",
+    "releaseDate": "2025-06-13",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "DRAN",
+      "enDisplay": "BXC-13 DRAN",
+      "zhHk": "BXC-13 翔龍",
+      "zhHant": "BXC-13 蒼龍",
+      "zhHans": "BXC-13 翔龍",
+      "ja": "BXC-13 ドラン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXC-13 DRANARCS 2-70K Metallic Coat: Blue.\nDran model's locks the CX BLADE.",
+      "zhHant": "BXC-13 蒼龍至尊S 2-70K 金屬塗層:水藍中收錄。\n能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "BXC-13 ドランアークS 2-70K メタルコート:ブルーに収録。\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-953715-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-17",
+    "releaseDate": "2025-05-14",
+    "rotation": "right",
+    "tags": [
+      "CX",
+      "LIMITED"
+    ],
+    "names": {
+      "en": "DRAN",
+      "enDisplay": "BXH-17 DRAN",
+      "zhHk": "BXH-17 翔龍 透明黑色版",
+      "zhHant": "BXH-17 蒼龍 透明闇黑版",
+      "zhHans": "BXH-17 翔龍 透明黑色版",
+      "ja": "BXH-17 ドラン クリアブラックVer."
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Dran model's locks the CX BLADE.",
+      "zhHant": "能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "「BEYBLADE X プレミアムX会員」の新規入会特典。\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-EVE-982524-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-16-01",
+    "releaseDate": "2025-05-03",
+    "rotation": "right",
+    "tags": [
+      "CONVENTION",
+      "CX"
+    ],
+    "names": {
+      "en": "DRAN",
+      "enDisplay": "BXH-16-01 DRAN",
+      "zhHk": "BXH-16-01 翔龍",
+      "zhHant": "BXH-16-01 蒼龍",
+      "zhHans": "BXH-16-01 翔龍",
+      "ja": "BXH-16-01 ドラン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-16-01 DRANBRAVES 6-60V Metallic Coat: Gold.\nDran model's locks the CX BLADE.",
+      "zhHant": "BXH-16-01 蒼龍勇氣S 6-60V 金屬塗層:燦金中收錄。\n能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "BXH-16-01 ドランブレイブS 6-60V メタルコート:ゴールドに収録。\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-EVE-982524-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-16-02",
+    "releaseDate": "2025-05-03",
+    "rotation": "right",
+    "tags": [
+      "CONVENTION",
+      "CX"
+    ],
+    "names": {
+      "en": "DRAN",
+      "enDisplay": "BXH-16-02 DRAN",
+      "zhHk": "BXH-16-02 翔龍",
+      "zhHant": "BXH-16-02 蒼龍",
+      "zhHans": "BXH-16-02 翔龍",
+      "ja": "BXH-16-02 ドラン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-16-02 DRANBRAVES 6-60V Metallic Coat: Silver.\nDran model's locks the CX BLADE.",
+      "zhHant": "BXH-16-02 蒼龍勇氣S 6-60V 金屬塗層:白銀中收錄。\n能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "BXH-16-02 ドランブレイブS 6-60V メタルコート:シルバーに収録。\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-EVE-982524-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-16-03",
+    "releaseDate": "2025-05-03",
+    "rotation": "right",
+    "tags": [
+      "CONVENTION",
+      "CX"
+    ],
+    "names": {
+      "en": "DRAN",
+      "enDisplay": "BXH-16-03 DRAN",
+      "zhHk": "BXH-16-03 翔龍",
+      "zhHant": "BXH-16-03 蒼龍",
+      "zhHans": "BXH-16-03 翔龍",
+      "ja": "BXH-16-03 ドラン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-16-03 DRANBRAVES 6-60V Metallic Coat: Silver.\nDran model's locks the CX BLADE.",
+      "zhHant": "BXH-16-03 蒼龍勇氣S 6-60V 金屬塗層:黃銅中收錄。\n能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "BXH-16-03 ドランブレイブS 6-60V メタルコート:ブロンズに収録。\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939627-01R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-04-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "HELLS",
+      "enDisplay": "HELLS",
+      "zhHk": "CX-05 煉獄",
+      "zhHant": "CX-05 惡魔",
+      "zhHans": "CX-05 惡魔",
+      "ja": "CX-05 ヘルズ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-939627-03R",
+    "category": "lockChip",
+    "series": "CX",
+    "releaseDate": "2025-04-26",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "HELLS",
+      "enDisplay": "HELLS",
+      "zhHk": "CX-05 煉獄",
+      "zhHant": "CX-05 惡魔",
+      "zhHans": "CX-05 惡魔",
+      "ja": "CX-05 ヘルズ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-EVE-958772-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-15",
+    "releaseDate": "2025-03-29",
+    "rotation": "right",
+    "tags": [
+      "CONVENTION",
+      "CX"
+    ],
+    "names": {
+      "en": "PERSEUS",
+      "enDisplay": "BXH-15 PERSEUS",
+      "zhHk": "BXH-15 英仙",
+      "zhHant": "BXH-15 英仙",
+      "zhHans": "BXH-15 英仙",
+      "ja": "BXH-15 ペルセウス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in BXH-15 PERSEUSDARKB 6-80W Metallic Coat: Gold.\nPerseus model lock parts that secure the CX BLADE.",
+      "zhHant": "BXH-15 英仙幽冥B 6-80W 金屬塗層:燦金中收錄。\n能夠鎖定 CX 鋼鐵戰刃的英仙圖騰固定配件。",
+      "ja": "BXH-15 ペルセウスダークB 6-80W メタルコート:ゴールドに収録。\nCXのブレードを固定するペルセウスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-612512-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-79",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Hornet",
+      "enDisplay": "BXG-79 Hornet",
+      "zhHk": "BXG-79 黃蜂",
+      "zhHant": "BXG-79 黃蜂",
+      "zhHans": "BXG-79 黃蜂",
+      "ja": "BXG-79 ホーネット"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-801434-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-80",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Kraken",
+      "enDisplay": "BXG-80 Kraken",
+      "zhHk": "BXG-80 海妖",
+      "zhHant": "BXG-80 海妖",
+      "zhHans": "BXG-80 海妖",
+      "ja": "BXG-80 クラーケン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-836947-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXG-81",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Bucks",
+      "enDisplay": "BXG-81 Bucks",
+      "zhHk": "BXG-81 雄鹿",
+      "zhHant": "BXG-81 雄鹿",
+      "zhHans": "BXG-81 雄鹿",
+      "ja": "BXG-81 バックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-671693-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "BXH-23",
+    "type": "balance",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "Drake",
+      "enDisplay": "BXH-23 Drake",
+      "zhHk": "BXH-23 魔龍",
+      "zhHant": "BXH-23 龍神",
+      "zhHans": "BXH-23 魔龍",
+      "ja": "BXH-23 ドレイク"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  },
+  {
+    "id": "LC-PRD-939597-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-01 DRAN",
+      "enDisplay": "CX-01 CX-01 DRAN",
+      "zhHk": "CX-01 翔龍",
+      "zhHant": "CX-01 蒼龍",
+      "ja": "CX-01 ドラン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-01 DRANBRAVES 6-60V.\\nDran model's locks the CX BLADE.",
+      "zhHant": "CX-01 蒼龍勇氣S 6-60V中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "CX-01 ドランブレイブS 6-60Vに収録。\\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939603-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-02",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-02 WIZARD",
+      "enDisplay": "CX-02 CX-02 WIZARD",
+      "zhHk": "CX-02 巫師",
+      "zhHant": "CX-02 魔導",
+      "ja": "CX-02 ウィザード"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-02 WIZARDARCR 4-55LO.\\nWizard model lock parts that secure the CX BLADE.",
+      "zhHant": "CX-02 魔導至尊R 4-55LO中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的魔導圖騰固定配件。",
+      "ja": "CX-02 ウィザードアークR 4-55LOに収録。\\nCXのブレードを固定するウィザードモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939610-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-03 PERSEUS",
+      "enDisplay": "CX-03 CX-03 PERSEUS",
+      "zhHk": "CX-03 英仙",
+      "zhHant": "CX-03 英仙",
+      "ja": "CX-03 ペルセウス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-03 PERSEUSDARKB 6-80W.\\nPerseus model lock parts that secure the CX BLADE.",
+      "zhHant": "CX-03 英仙幽冥B 6-80W中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的英仙圖騰固定配件。",
+      "ja": "CX-03 ペルセウスダークB 6-80Wに収録。\\nCXのブレードを固定するペルセウスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939634-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-04-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-04-01 DRAN",
+      "enDisplay": "CX-04-01 CX-04-01 DRAN",
+      "zhHk": "CX-04-01 翔龍",
+      "zhHant": "CX-04-01 蒼龍",
+      "ja": "CX-04-01 ドラン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-04-01 DRANBRAVES 6-60V Special Ver.\\nDran model's locks the CX BLADE.",
+      "zhHant": "CX-04-01 蒼龍勇氣S 6-60V 特別Ver.中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的蒼龍圖騰固定配件。",
+      "ja": "CX-04-01 ドランブレイブS 6-60V スペシャルVer.に収録。\\nCXのブレードを固定するドランモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939634-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-04-02",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-04-02 PERSEUS",
+      "enDisplay": "CX-04-02 CX-04-02 PERSEUS",
+      "zhHk": "CX-04-02 英仙",
+      "zhHant": "CX-04-02 英仙",
+      "ja": "CX-04-02 ペルセウス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-04-02 PERSEUSDARKB 6-80W Special Ver.\\nPerseus model lock parts that secure the CX BLADE.",
+      "zhHant": "CX-04-02 英仙幽冥B 6-80W 特別Ver.中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的英仙圖騰固定配件。",
+      "ja": "CX-04-02 ペルセウスダークB 6-80W スペシャルVer.に収録。\\nCXのブレードを固定するペルセウスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939627-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-05-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-05-01 HELLS",
+      "enDisplay": "CX-05-01 CX-05-01 HELLS",
+      "zhHk": "CX-05-01 煉獄",
+      "zhHant": "CX-05-01 惡魔",
+      "ja": "CX-05-01 ヘルズ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-05-01 HELLSREAPERT 4-70K.\\nHells model's parts lock to secure the CX BLADES.",
+      "zhHant": "CX-05-01 惡魔獵魂T 4-70K中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的惡魔紋章固定配件。",
+      "ja": "CX-05-01 ヘルズリーパーT 4-70Kに収録。\\nCXのブレードを固定するヘルズモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939627-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-05-02",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-05-02 RHINO",
+      "enDisplay": "CX-05-02 CX-05-02 RHINO",
+      "zhHk": "CX-05-02 犀牛",
+      "zhHant": "CX-05-02 戰犀",
+      "ja": "CX-05-02 ライノ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-05-02 RHINOREAPERC 4-55D.\\nRhino model's parts lock to secure the CX BLADES.",
+      "zhHant": "CX-05-02 戰犀獵魂C 4-55D中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的戰犀紋章固定配件。",
+      "ja": "CX-05-02 ライノリーパーC 4-55Dに収録。\\nCXのブレードを固定するライノモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-939627-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-05-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-05-03 HELLS",
+      "enDisplay": "CX-05-03 CX-05-03 HELLS",
+      "zhHk": "CX-05-03 煉獄",
+      "zhHant": "CX-05-03 惡魔",
+      "ja": "CX-05-03 ヘルズ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-05-03 HELLSARCT 3-85O.\\nHells model's parts lock to secure the CX BLADES.",
+      "zhHant": "CX-05-03 惡魔至尊T 3-85O中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的惡魔紋章固定配件。",
+      "ja": "CX-05-03 ヘルズアークT 3-85Oに収録。\\nCXのブレードを固定するヘルズモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956969-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-06-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-06-01 FOX",
+      "enDisplay": "CX-06-01 CX-06-01 FOX",
+      "zhHk": "CX-06-01 妖狐",
+      "zhHant": "CX-06-01 極狐",
+      "ja": "CX-06-01 フォックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-06-01 FOXBRUSHJ 9-70GR.\\nFox model's locking parts secure CX's BLADES.",
+      "zhHant": "CX-06-01 極狐九尾J 9-70GR中收錄。\\n能夠鎖定CX 鋼鐵戰刃的鎖定紋章。",
+      "ja": "CX-06-01 フォックスブラッシュJ 9-70GRに収録。\\nCXのブレードを固定するフォックスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956969-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-06-02",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-06-02 FOX",
+      "enDisplay": "CX-06-02 CX-06-02 FOX",
+      "zhHk": "CX-06-02 妖狐",
+      "zhHant": "CX-06-02 極狐",
+      "ja": "CX-06-02 フォックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-06-02 FOXBRUSHJ 0-80DB.\\nFox model's locking parts secure CX's BLADES.",
+      "zhHant": "CX-06-02 極狐九尾J 0-80DB中收錄。\\n能夠鎖定CX 鋼鐵戰刃的鎖定紋章。",
+      "ja": "CX-06-02 フォックスブラッシュJ 0-80DBに収録。\\nCXのブレードを固定するフォックスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956969-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-06-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-06-03 FOX",
+      "enDisplay": "CX-06-03 CX-06-03 FOX",
+      "zhHk": "CX-06-03 妖狐",
+      "zhHant": "CX-06-03 極狐",
+      "ja": "CX-06-03 フォックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-06-03 FOXBRUSHJ 2-60U.\\nFox model's locking parts secure CX's BLADES.",
+      "zhHant": "CX-06-03 極狐九尾J 2-60U中收錄。\\n能夠鎖定CX 鋼鐵戰刃的鎖定紋章。",
+      "ja": "CX-06-03 フォックスブラッシュJ 2-60Uに収録。\\nCXのブレードを固定するフォックスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956976-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-07",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-07 PEGASUS",
+      "enDisplay": "CX-07 CX-07 PEGASUS",
+      "zhHk": "CX-07 天馬",
+      "zhHant": "CX-07 天馬",
+      "ja": "CX-07 ペガサス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-07 PEGASUSBLASTATr Metallic Coat: Green.\\nLocking parts for the Pegasus model that secure the BLADES of the CX.",
+      "zhHant": "CX-07 天馬爆擊ATr 金屬塗層:碧綠中收錄。\\n能夠鎖定CX 鋼鐵戰刃的天馬鎖定紋章。",
+      "ja": "CX-07 ペガサスブラストATr メタルコート:グリーンに収録。\\nCXのブレードを固定するペガサスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956983-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-08-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-08-01 CERBERUS",
+      "enDisplay": "CX-08-01 CX-08-01 CERBERUS",
+      "zhHk": "CX-08-01 地獄犬",
+      "zhHant": "CX-08-01 魔犬",
+      "ja": "CX-08-01 ケルベロス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-08-01 CERBERUSFLAMEW 5-80WB.\\nCerberus model locking parts to fix CX BLADES.",
+      "zhHant": "CX-08-01 魔犬烈焰W 5-80WB中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的魔犬鎖定紋章。",
+      "ja": "CX-08-01 ケルベロスフレイムW 5-80WBに収録。\\nCXのブレードを固定するケルベロスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956983-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-08-02",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-08-02 WHALE",
+      "enDisplay": "CX-08-02 CX-08-02 WHALE",
+      "zhHk": "CX-08-02 戰鯨",
+      "zhHant": "CX-08-02 巨鯨",
+      "ja": "CX-08-02 ホエール"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-08-02 WHALEFLAMEM 3-85HT.\\nLocking parts for the Whale model that secure the BLADES of the CX.",
+      "zhHant": "CX-08-02 巨鯨烈焰M 3-85HT中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的巨鯨鎖定紋章。",
+      "ja": "CX-08-02 ホエールフレイムM 3-85HTに収録。\\nCXのブレードを固定するホエールモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-956983-03",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-08-03",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-08-03 CERBERUS",
+      "enDisplay": "CX-08-03 CX-08-03 CERBERUS",
+      "zhHk": "CX-08-03 地獄犬",
+      "zhHant": "CX-08-03 魔犬",
+      "ja": "CX-08-03 ケルベロス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-08-03 CERBERUSDARKW 1-60F.\\nCerberus model locking parts to fix CX BLADES.",
+      "zhHant": "CX-08-03 魔犬幽冥W 1-60F中收錄。\\n能夠鎖定 CX 鋼鐵戰刃的魔犬鎖定紋章。",
+      "ja": "CX-08-03 ケルベロスダークW 1-60Fに収録。\\nCXのブレードを固定するケルベロスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-995678-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-09",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-09 SOL",
+      "enDisplay": "CX-09 CX-09 SOL",
+      "zhHk": "CX-09 天陽",
+      "zhHant": "CX-09 焰神",
+      "ja": "CX-09 ソル"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-09 SOLECLIPSED 5-70TK.\\nSol model lock parts that secure the CX BLADES.",
+      "zhHant": "CX-09 焰神滅世D 5-70TK中收錄。\\n用於固定CX刀刃的焰神鎖定紋章。",
+      "ja": "CX-09 ソルエクリプスD 5-70TKに収録。\\nCXのブレードを固定するソルモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-097242-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-10",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-10 WOLF",
+      "enDisplay": "CX-10 CX-10 WOLF",
+      "zhHk": "CX-10 戰狼",
+      "zhHant": "CX-10 銀狼",
+      "ja": "CX-10 ウルフ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-10 WOLFHUNTF 0-60DB.\\nWolf model locking component for securing the CX BLADE.",
+      "zhHant": "CX-10 銀狼狩獵F 0-60DB中收錄。\\n用於固定CX戰刃的銀狼鎖定紋章。",
+      "ja": "CX-10 ウルフハントF 0-60DBに収録。\\nCXのブレードを固定するウルフモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-098775-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-11-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-11-01 EMPEROR",
+      "enDisplay": "CX-11-01 CX-11-01 EMPEROR",
+      "zhHk": "CX-11-01 帝皇",
+      "zhHant": "CX-11-01 帝王",
+      "ja": "CX-11-01 エンペラー"
+    },
+    "stats": {
+      "attack": 2,
+      "defense": 2,
+      "stamina": 1,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-11-01 EMPERORMIGHTHOp Metallic Coat: Black.\\nThe lock component for securing the CX BLADE on the Emperor model. The LOCK CHIP, whose weight has increased due to the metal parts.",
+      "zhHant": "CX-11-01 帝王威能HOp 金屬塗層:闇黑中收錄。\\n用於固定CX戰刃的帝王鎖定紋章。採用金屬材質使重量增加。",
+      "ja": "CX-11-01 エンペラーマイトHOp メタルコート:ブラックに収録。\\nCXのブレードを固定するエンペラーモデルのロックパーツ。メタルパーツにより重量が増加したロックチップ。"
+    }
+  },
+  {
+    "id": "LC-PRD-096153-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-12",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-12 PHOENIX",
+      "enDisplay": "CX-12 CX-12 PHOENIX",
+      "zhHk": "CX-12 鳳凰",
+      "zhHant": "CX-12 鳳凰",
+      "ja": "CX-12 フェニックス"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-12 PHOENIXFLAREZ 9-80WW Metallic Coat: Red..\\nA Phoenix-model LOCK CHIP that secures the CX BLADE.",
+      "zhHant": "CX-12 鳳凰閃焰Z 9-80WW 金屬塗層:火紅中收錄。\\n用來固定CX戰刃的鳳凰鎖定紋章。",
+      "ja": "CX-12 フェニックスフレアZ 9-80WW メタルコート:レッドに収録。\\nCXのブレードを固定するフェニックスモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-097259-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-13",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-13 BAHAMUT",
+      "enDisplay": "CX-13 CX-13 BAHAMUT",
+      "zhHk": "CX-13 龍王",
+      "zhHant": "CX-13 龍王",
+      "ja": "CX-13 バハムート"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-13 BAHAMUTBLITZBK 1-50I.\\nBahamut model locking parts for securing the CX BLADES.",
+      "zhHant": "CX-13 龍王閃擊BK 1-50I中收錄。\\n用於固定CX戰刃的龍王鎖定紋章。",
+      "ja": "CX-13 バハムートブリッツBK 1-50Iに収録。\\nCXのブレードを固定するバハムートモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-097266-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-14",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-14 KNIGHT",
+      "enDisplay": "CX-14 CX-14 KNIGHT",
+      "zhHk": "CX-14 騎士",
+      "zhHant": "CX-14 騎士",
+      "ja": "CX-14 ナイト"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-14 KNIGHTFORTRESSGV 8-70UN.\\nThe lock component for the knight model securing the CX BLADE.",
+      "zhHant": "CX-14騎士堡壘GV 8-70UN中收錄。\\n用於固定CX戰刃的騎士鎖定紋章。",
+      "ja": "CX-14 ナイトフォートレスGV 8-70UNに収録。\\nCXのブレードを固定するナイトモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-097273-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-15",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-15 RAGNA",
+      "enDisplay": "CX-15 CX-15 RAGNA",
+      "zhHk": "CX-15 邪神",
+      "zhHant": "CX-15 邪神",
+      "ja": "CX-15 ラグナ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-15 RAGNARAGEFE 4-55Y.\\nThe locking component for the Ragna model securing the CX BLADE.",
+      "zhHant": "CX-15 邪神狂怒FE 4-55Y中收錄。\\n用於固定CX戰刃的邪神鎖定紋章。",
+      "ja": "CX-15 ラグナレイジFE 4-55Yに収録。\\nCXのブレードを固定するラグナモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-097280-00",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-16",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-16 BAHAMUT",
+      "enDisplay": "CX-16 CX-16 BAHAMUT",
+      "zhHk": "CX-16 龍王",
+      "zhHant": "CX-16 龍王",
+      "ja": "CX-16 バハムート"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-16 BAHAMUTBLITZBK 1-50I Special Ver.\\nBahamut model locking parts for securing the CX BLADES.",
+      "zhHant": "CX-16 龍王閃擊BK 1-50I 異色版中收錄。\\n用於固定CX戰刃的龍王鎖定紋章。",
+      "ja": "CX-16 バハムートブリッツBK 1-50I スペシャルVer.に収録。\\nCXのブレードを固定するバハムートモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-096146-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-17-01",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-01 UNICORN",
+      "enDisplay": "CX-17-01 CX-17-01 UNICORN",
+      "zhHk": "CX-17-01 獨角",
+      "zhHant": "CX-17-01 獨角",
+      "ja": "CX-17-01 ユニコーン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-01 UNICORNDELTAPO 3-60GU.\\nA locking part for the Unicorn model used to secure the CX BLADES.",
+      "zhHant": "CX-17-01 獨角極變PO 3-60GU中收錄。\\n用來固定CX戰刃的獨角鎖定紋章。",
+      "ja": "CX-17-01 ユニコーンデルタPO 3-60GUに収録。\\nCXのブレードを固定するユニコーンモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-096146-02",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-17-02",
+    "rotation": "right",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-17-02 UNICORN",
+      "enDisplay": "CX-17-02 CX-17-02 UNICORN",
+      "zhHk": "CX-17-02 獨角",
+      "zhHant": "CX-17-02 獨角",
+      "ja": "CX-17-02 ユニコーン"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    },
+    "descriptions": {
+      "en": "Included in CX-17-02 UNICORNDELTAPO 1-80GR.\\nA locking part for the Unicorn model used to secure the CX BLADES.",
+      "zhHant": "CX-17-02 獨角極變PO 1-80GR中收錄。\\n用來固定CX戰刃的獨角鎖定紋章。",
+      "ja": "CX-17-02 ユニコーンデルタPO 1-80GRに収録。\\nCXのブレードを固定するユニコーンモデルのロックパーツ。"
+    }
+  },
+  {
+    "id": "LC-PRD-096177-01",
+    "category": "lockChip",
+    "series": "CX",
+    "setID": "CX-18-01",
+    "tags": [
+      "CX"
+    ],
+    "names": {
+      "en": "CX-18-01 Brachio",
+      "enDisplay": "CX-18-01 CX-18-01 Brachio",
+      "zhHk": "CX-18-01 腕龍",
+      "zhHant": "CX-18-01 腕龍",
+      "ja": "CX-18-01 ブラキオ"
+    },
+    "stats": {
+      "attack": 0,
+      "defense": 0,
+      "stamina": 0,
+      "burst": 0,
+      "dash": 0
+    }
+  }
+]
